@@ -1,0 +1,566 @@
+district,seasonal_cluster
+Adilabad,0
+Agra,2
+Ahmedabad,2
+Ahmednagar,2
+Ajmer,0
+Akola,2
+Alappuzha,0
+Aligarh,0
+Alirajpur,0
+Alwar,1
+Ambala,2
+Ambedkar Nagar,0
+Amravati,0
+Amreli,2
+Amritsar,2
+Amroha,2
+Anand,2
+Ananthapuramu,2
+Anantnag,2
+Anugul,0
+Anuppur,2
+Araria,0
+Ariyalur,0
+Arwal,0
+Ashoknagar,0
+Auraiya,0
+Aurangabad,0
+Ayodhya,0
+Azamgarh,0
+Bagalkote,0
+Baghpat,1
+Bahraich,0
+Baksa,0
+Balaghat,0
+Balangir,0
+Baleshwar,0
+Ballari,0
+Ballia,0
+Balrampur,0
+Banas Kantha,1
+Banda,0
+Banka,0
+Bankura,0
+Banswara,0
+Barabanki,0
+Baran,0
+Bareilly,0
+Bargarh,0
+Barmer,1
+Barnala,1
+Barpeta,0
+Barwani,2
+Bastar,0
+Basti,0
+Bathinda,2
+Beed,0
+Begusarai,0
+Belagavi,0
+Bengaluru Rural,2
+Bengaluru Urban,2
+Betul,0
+Bhadohi,0
+Bhadrak,0
+Bhagalpur,0
+Bhandara,0
+Bharatpur,2
+Bharuch,0
+Bhavnagar,2
+Bhilwara,2
+Bhind,2
+Bhiwani,2
+Bhojpur,0
+Bhopal,0
+Bidar,0
+Bijnor,0
+Bikaner,1
+Bilaspur,0
+Birbhum,0
+Bokaro,0
+Bongaigaon,0
+Boudh,0
+Budaun,2
+Bulandshahr,0
+Buldhana,0
+Bundi,0
+Burhanpur,0
+Buxar,0
+Cachar,0
+Central,0
+Chamarajanagara,2
+Champawat,2
+Chandauli,0
+Chandigarh,1
+Chandrapur,0
+Changlang,0
+Chatra,0
+Chennai,0
+Chhatarpur,0
+Chhatrapati Sambhajinagar,0
+Chhindwara,0
+Chikkaballapura,2
+Chikkamagaluru,0
+Chirang,0
+Chitradurga,2
+Chitrakoot,2
+Chittoor,2
+Chittorgarh,0
+Churu,1
+Coimbatore,2
+Cooch Behar,0
+Cuddalore,2
+Cuttack,0
+Dadra And Nagar Haveli,0
+Dahod,0
+Dakshin Bastar Dantewada,0
+Dakshin Dinajpur,0
+Dakshina Kannada,0
+Daman,0
+Damoh,0
+Dangs,0
+Darbhanga,0
+Darjeeling,0
+Darrang,0
+Datia,2
+Dausa,1
+Davangere,0
+Dehradun,2
+Deogarh,0
+Deoghar,0
+Deoria,0
+Dewas,2
+Dhalai,0
+Dhamtari,0
+Dhanbad,0
+Dhar,2
+Dharashiv,0
+Dharmapuri,2
+Dharwad,2
+Dhemaji,0
+Dhenkanal,0
+Dholpur,2
+Dhubri,0
+Dhule,0
+Dibrugarh,0
+Dimapur,0
+Dindigul,2
+Dindori,0
+Diu,0
+Dumka,0
+Dungarpur,0
+Durg,0
+East,2
+East Garo Hills,0
+East Godavari,0
+East Khasi Hills,0
+East Siang,0
+East Singhbum,0
+Ernakulam,0
+Erode,2
+Etah,0
+Etawah,2
+Faridabad,1
+Faridkot,0
+Farrukhabad,2
+Fatehabad,2
+Fatehgarh Sahib,1
+Fatehpur,2
+Ferozepur,0
+Firozabad,2
+Gadag,2
+Gadchiroli,0
+Gajapati,0
+Gandhinagar,3
+Ganganagar,2
+Ganjam,0
+Garhwa,0
+Gautam Buddha Nagar,2
+Gaya,0
+Ghaziabad,2
+Ghazipur,0
+Giridih,0
+Goalpara,0
+Godda,0
+Golaghat,0
+Gonda,0
+Gondia,0
+Gopalganj,0
+Gorakhpur,0
+Gumla,0
+Guna,2
+Guntur,0
+Gurdaspur,0
+Gurugram,1
+Gwalior,2
+Hailakandi,0
+Hamirpur,0
+Hanumangarh,2
+Harda,0
+Hardoi,0
+Haridwar,0
+Hassan,0
+Hathras,2
+Haveri,0
+Hazaribagh,0
+Hingoli,0
+Hisar,0
+Hooghly,2
+Hoshiarpur,2
+Howrah,0
+Hyderabad,2
+Idukki,2
+Imphal East,0
+Indore,2
+Jabalpur,0
+Jagatsinghapur,0
+Jaipur,1
+Jaisalmer,1
+Jajapur,0
+Jalandhar,1
+Jalaun,0
+Jalgaon,2
+Jalna,0
+Jalore,1
+Jalpaiguri,0
+Jammu,0
+Jamnagar,0
+Jamtara,0
+Jamui,0
+Janjgir-Champa,0
+Jashpur,0
+Jaunpur,0
+Jehanabad,0
+Jhabua,0
+Jhajjar,0
+Jhalawar,0
+Jhansi,0
+Jharsuguda,0
+Jhunjhunu,3
+Jind,2
+Jodhpur,1
+Jorhat,0
+Junagadh,2
+Kabeerdham,2
+Kachchh,2
+Kaimur (Bhabua),0
+Kaithal,1
+Kalaburagi,0
+Kalahandi,0
+Kamrup,0
+Kamrup Metro,0
+Kancheepuram,0
+Kandhamal,0
+Kangra,0
+Kannauj,2
+Kanniyakumari,0
+Kannur,0
+Kanpur Dehat,2
+Kanpur Nagar,0
+Kapurthala,2
+Karaikal,0
+Karauli,2
+Karbi Anglong,0
+Karimganj,0
+Karimnagar,0
+Karnal,1
+Karur,0
+Kasaragod,2
+Kasganj,0
+Kathua,0
+Katihar,0
+Katni,0
+Kaushambi,2
+Kendrapara,0
+Kendujhar,0
+Khagaria,0
+Khammam,0
+Khandwa (East Nimar),0
+Khargone (West Nimar),0
+Kheda,0
+Kheri,0
+Khordha,0
+Khunti,0
+Kishanganj,0
+Kodagu,0
+Koderma,0
+Kohima,0
+Kokrajhar,2
+Kolar,2
+Kolhapur,0
+Kollam,0
+Koppal,0
+Koraput,0
+Korba,0
+Korea,0
+Kota,0
+Kottayam,0
+Kozhikode,0
+Krishna,0
+Krishnagiri,2
+Kullu,0
+Kurnool,0
+Kurukshetra,1
+Kushi Nagar,0
+Lakhimpur,0
+Lakhisarai,0
+Lalitpur,0
+Latehar,0
+Latur,2
+Lohardaga,0
+Lohit,0
+Lucknow,2
+Ludhiana,2
+Madhepura,0
+Madhubani,0
+Madurai,2
+Mahabubnagar,2
+Maharajganj,0
+Mahasamund,0
+Mahendragarh,1
+Mahesana,1
+Mahoba,0
+Mainpuri,0
+Malappuram,0
+Malda,0
+Malkangiri,0
+Mandi,0
+Mandla,0
+Mandsaur,2
+Mandya,0
+Mansa,2
+Marigaon,0
+Mathura,0
+Mau,0
+Mayurbhanj,0
+Medak,1
+Meerut,2
+Mirzapur,0
+Moga,1
+Mokokchung,0
+Mon,0
+Moradabad,2
+Morena,2
+Mumbai,0
+Mumbai Suburban,0
+Munger,0
+Murshidabad,2
+Muzaffarnagar,2
+Muzaffarpur,0
+Mysuru,0
+Nabarangpur,0
+Nadia,0
+Nagaon,0
+Nagapattinam,0
+Nagaur,1
+Nagpur,0
+Nainital,1
+Nalanda,0
+Nalbari,0
+Nalgonda,0
+Namakkal,2
+Nanded,0
+Nandurbar,0
+Narmada,0
+Narmadapuram,0
+Narsimhapur,0
+Nashik,0
+Navsari,0
+Nawada,0
+Nayagarh,0
+Neemuch,0
+New Delhi,2
+Nizamabad,2
+North,0
+North 24 Parganas,0
+North And Middle Andaman,0
+North East,0
+North Goa,0
+North Tripura,0
+North West,0
+Nuapada,0
+Nuh,0
+Pakur,0
+Palakkad,0
+Palamu,0
+Pali,2
+Palwal,0
+Panch Mahals,0
+Panchkula,2
+Panipat,2
+Panna,0
+Parbhani,2
+Paschim Bardhaman,0
+Paschim Medinipur,0
+Pashchim Champaran,0
+Patan,1
+Pathanamthitta,0
+Patiala,1
+Patna,0
+Perambalur,0
+Pilibhit,0
+Pondicherry,2
+Porbandar,2
+Prakasam,0
+Pratapgarh,0
+Prayagraj,0
+Pudukkottai,0
+Pune,0
+Purba Bardhaman,2
+Purba Medinipur,2
+Purbi Champaran,0
+Puri,0
+Purnia,0
+Purulia,0
+Rae Bareli,0
+Raichur,0
+Raigad,0
+Raigarh,0
+Raipur,0
+Raisen,0
+Rajgarh,2
+Rajkot,0
+Rajnandgaon,0
+Rajouri,0
+Rajsamand,0
+Ramanagara,2
+Ramanathapuram,0
+Ramgarh,0
+Rampur,0
+Ranchi,0
+Ranga Reddy,2
+Ratlam,2
+Ratnagiri,0
+Rayagada,0
+Reasi,0
+Rewa,0
+Rewari,1
+Ri Bhoi,0
+Rohtak,0
+Rohtas,0
+Rupnagar,2
+S.A.S Nagar,2
+Sabar Kantha,2
+Sagar,0
+Saharanpur,2
+Saharsa,0
+Sahebganj,0
+Salem,2
+Samastipur,0
+Sambalpur,0
+Sangli,0
+Sangrur,1
+Sant Kabeer Nagar,0
+Saraikela Kharsawan,0
+Saran,0
+Satara,0
+Satna,0
+Sawai Madhopur,0
+Sehore,2
+Seoni,0
+Shahdol,0
+Shahid Bhagat Singh Nagar,2
+Shahjahanpur,0
+Shajapur,0
+Sheikhpura,0
+Sheohar,0
+Sheopur,2
+Shivamogga,0
+Shivpuri,2
+Shravasti,0
+Siddharth Nagar,0
+Sidhi,0
+Sikar,1
+Simdega,0
+Sindhudurg,0
+Singrauli,0
+Sirmaur,2
+Sirohi,2
+Sirsa,2
+Sitamarhi,0
+Sitapur,0
+Sivaganga,2
+Sivasagar,0
+Siwan,0
+Solan,2
+Solapur,0
+Sonbhadra,0
+Sonepur,0
+Sonipat,2
+Sonitpur,0
+South,1
+South 24 Parganas,0
+South Andamans,0
+South Garo Hills,0
+South Goa,0
+South Tripura,0
+South West,2
+Sri Muktsar Sahib,0
+Sri Potti Sriramulu Nellore,0
+Srikakulam,0
+Sultanpur,0
+Sundargarh,0
+Supaul,0
+Surat,0
+Surendranagar,0
+Surguja,0
+Tapi,0
+Tarn Taran,2
+Thane,0
+Thanjavur,0
+The Nilgiris,0
+Theni,2
+Thiruvallur,0
+Thiruvananthapuram,2
+Thiruvarur,0
+Thoothukkudi,2
+Thrissur,0
+Tikamgarh,0
+Tinsukia,0
+Tirap,0
+Tiruchirappalli,0
+Tirunelveli,0
+Tiruppur,0
+Tiruvannamalai,0
+Tonk,0
+Tumakuru,2
+Udaipur,0
+Udalguri,0
+Udam Singh Nagar,0
+Udhampur,0
+Udupi,0
+Ujjain,0
+Umaria,0
+Una,0
+Unnao,0
+Uttar Bastar Kanker,0
+Uttar Dinajpur,0
+Uttara Kannada,0
+Vadodara,2
+Vaishali,0
+Valsad,0
+Varanasi,2
+Vellore,2
+Vidisha,0
+Vijayapura,0
+Viluppuram,0
+Virudhunagar,0
+Visakhapatnam,0
+Vizianagaram,0
+Warangal,0
+Wardha,0
+Washim,0
+Wayanad,0
+West,2
+West Garo Hills,0
+West Godavari,0
+West Jaintia Hills,0
+West Khasi Hills,0
+West Singhbhum,0
+West Tripura,0
+Wokha,0
+Y.S.R.,2
+Yadgir,0
+Yamunanagar,2
+Yanam,0
+Yavatmal,0
