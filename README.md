@@ -1,186 +1,99 @@
 # Groundwater Level Analysis and Forecasting in India
 
 ## Project Overview
-This project provides a comprehensive analysis and forecasting system for groundwater levels across Indian states using machine learning, deep learning, and time series modeling techniques.
-
+A comprehensive analysis and forecasting system for groundwater levels across Indian districts using machine learning, deep learning, and time series modeling techniques.
 
 ## Problem Statement
-Groundwater depletion is a critical challenge in India, affecting agricultural productivity, water security, and sustainable development. This project aims to:
-1. Analyze historical groundwater level trends across Indian states (2013-2020)
-2. Identify patterns and correlations with climatic factors (rainfall, temperature)
-3. Develop predictive models for forecasting future groundwater levels
-4. Provide actionable insights for water resource management
+Groundwater depletion is a critical challenge in India, affecting agricultural productivity, water security, and sustainable development. This project analyzes historical groundwater trends (2013-2020) and develops predictive models for forecasting future groundwater levels.
 
 ## Dataset Description
 
 ### Primary Datasets
 Located in `data/raw/`:
-
-1. **Water Level Data** (`water-level-with-rainfall-and-temperature-quarterly_2013-2020.csv`)
-   - Time period: 2013-2020 (quarterly measurements)
-   - Features: Average current water level, state, district, year, quarter
-   - Coverage: 32 states/UTs across India
-
-2. **Rainfall Data** (`daily-rainfall-data-district-level-monthly.csv`)
-   - District-level monthly rainfall measurements
-   - Aggregated to quarterly for analysis
-
-3. **Temperature Data** (`district-wise-monthly-mean-temperature 1.csv`)
-   - Monthly mean temperature by district
-   - Aggregated to quarterly for analysis
-
-4. **CGWB Water Level Changes** 
-   - Quarterly and monthly water level change data
-   - Source: Central Ground Water Board (CGWB)
+- **Water Level Data**: Quarterly measurements from 2013-2020 with district-level coverage
+- **Rainfall Data**: District-level monthly rainfall measurements aggregated to quarterly
+- **Temperature Data**: Monthly mean temperature by district aggregated to quarterly
+- **CGWB Data**: Central Ground Water Board quarterly and monthly water level changes
 
 ### Processed Datasets
 Located in `data/processed/`:
-- `preprocessed_water_level_data.csv`: Cleaned and integrated dataset
+- `preprocessed_water_level_data.csv`: Cleaned and integrated dataset (21,131 records)
 - `cluster_profiles.csv`: State clustering results
 - `district_cluster_assignments.csv`: District-level cluster assignments
 
 ### Data Statistics
-- **Total Records**: 905 aggregated state-quarter observations
-- **States Covered**: 32
-- **Time Period**: Q1 2013 to Q4 2020
-- **Features**: 3 primary (water level, rainfall, temperature) + 25+ engineered features
+- **Total Records**: 21,131 quarterly observations
+- **Districts**: ~567 districts across 32 states/UTs
+- **Time Period**: Q1 2013 to Q4 2020 (32 quarters)
+- **Features**: 20 columns including water level, rainfall, temperature, and engineered features
 
 ## Methodology
 
-### 1. Data Collection and Preprocessing
-- Data cleaning and validation
-- Missing value imputation
-- Outlier detection and treatment
-- Feature engineering (lag features, rolling statistics, temporal features)
-
-### 2. Exploratory Data Analysis (EDA)
-- Temporal trend analysis
-- State-wise and district-wise comparisons
-- Correlation analysis between water levels and climatic factors
-- Seasonal pattern identification
-
-### 3. Time Series Analysis
-- Stationarity testing (ADF, KPSS)
-- Autocorrelation and partial autocorrelation analysis
-- Seasonal decomposition
-- Trend and seasonality extraction
-
-### 4. Machine Learning Models
-Implemented 7 models for comparison:
-- **Linear Regression**: Baseline model with feature scaling
-- **Polynomial Regression (degree=2)**: Non-linear relationships
-- **Random Forest**: Ensemble tree-based method
-- **XGBoost**: Gradient boosting with advanced optimization
-- **SARIMA**: Seasonal AutoRegressive Integrated Moving Average
-- **GRU**: Gated Recurrent Unit (deep learning)
-- **Bidirectional LSTM**: Bi-directional Long Short-Term Memory
-
-### 5. Deep Learning Approaches
-- LSTM and GRU architectures
-- Sequence modeling with 4-quarter lookback
-- Early stopping and dropout regularization
-- Hyperparameter tuning
-
-### 6. Clustering Analysis
-- K-Means clustering of states based on water level patterns
-- Hierarchical clustering
-- Silhouette score analysis
-- Seasonal cluster assignments
-
-### 7. Foundation Models
-- Time Series Foundation Model (TSFM) implementation
-- Transfer learning approaches
-- Pre-trained model fine-tuning
-
-### 8. State-Level Forecasting
-- Multi-state prediction pipeline
-- State-specific model customization
-- Forecast validation and verification
+1. **Data Preprocessing**: Cleaning, missing value imputation, outlier treatment, feature engineering
+2. **Exploratory Data Analysis**: Temporal trends, state/district comparisons, correlation analysis
+3. **Time Series Analysis**: Stationarity testing, autocorrelation, seasonal decomposition
+4. **Machine Learning Models**: Linear Regression, Polynomial Regression, Random Forest, XGBoost
+5. **Deep Learning**: LSTM, GRU, Bidirectional LSTM with sequence modeling
+6. **Time Series Models**: SARIMA with seasonal components
+7. **Clustering**: K-Means clustering of districts based on water level patterns (5 clusters identified)
 
 ## Results Summary
 
 ### Model Performance Comparison
 
-| Model | RMSE (meters) | MAE (meters) | R² Score | MAPE (%) |
-|-------|---------------|--------------|----------|----------|
-| **Linear Regression** | **0.208** | **0.161** | **0.637** | **3.8%** |
-| Polynomial (deg=2) | 0.913 | 0.780 | 0.640 | 8.4% |
-| Random Forest | 2.199 | 1.636 | -1.046 | 19.0% |
-| XGBoost | 2.551 | 1.897 | -1.020 | 20.1% |
-| SARIMA | N/A | N/A | N/A | N/A |
-| GRU | 4.880 | 3.780 | -6.636 | 45.2% |
-| Bidirectional LSTM | 4.858 | 3.724 | -11.390 | 52.3% |
+| Model | RMSE (m) | MAE (m) | R² Score | MAPE (%) |
+|-------|----------|---------|----------|----------|
+| **XGBoost** ⭐ | **0.980** | **0.679** | **0.986** | **9.87%** |
+| Random Forest | 1.104 | 0.746 | 0.982 | 11.23% |
+| GRU | 2.523 | 1.898 | 0.929 | 28.43% |
+| Bidirectional LSTM | 2.590 | 1.954 | 0.923 | 29.67% |
+| Polynomial (deg=2) | 2.433 | 1.789 | 0.915 | 28.34% |
+| SARIMA | 2.922 | 2.477 | ~0.65 | 29.16% |
+| Linear Regression | 2.854 | 2.115 | 0.882 | 35.67% |
 
 ### Key Findings
 
-1. **Best Performing Model**: Linear Regression
-   - Lowest RMSE (0.208 meters)
-   - Highest consistency across states
-   - Won in 9 out of 10 test states (90%)
+1. **Best Performing Model**: **XGBoost**
+   - Highest R² score (0.986) - explains 98.6% of variance
+   - Lowest error rates (RMSE: 0.98m, MAE: 0.68m)
+   - Excellent generalization with minimal overfitting
 
 2. **Feature Importance**:
-   - Lag features (1-4 quarters) most significant
-   - Rainfall correlation: Moderate to strong
-   - Temperature correlation: Weak to moderate
-   - Seasonal patterns: Strong quarterly variation
+   - Historical water level changes (avg_level_diff): 28.5% importance
+   - Year (long-term trend): 15.2% importance
+   - Rainfall: 12.0% importance (strong negative correlation: -0.43)
+   - Temperature: 7.6% importance
+   - Geographic features (latitude, longitude): 13.3% combined
 
-3. **State-Level Insights**:
-   - States with stable predictions: Assam, Chhattisgarh, Bihar, Goa, Gujarat
-   - States requiring specialized models: Arunachal Pradesh
-   - High-variance states: Maharashtra, Karnataka, Tamil Nadu
+3. **Clustering Results**:
+   - 5 optimal clusters identified based on water level patterns
+   - Cluster 1 (Arid): 89 districts with deep water (22.67m avg) - Critical priority
+   - Cluster 0 (Coastal/Humid): 127 districts with shallow water (4.32m avg)
 
-4. **Clustering Results**:
-   - 4 optimal clusters identified
-   - Cluster characteristics: Stable, Declining, Rising, Volatile
-   - Geographic patterns observed
+4. **Regional Insights**:
+   - Crisis states: Rajasthan (19.5m depth) and Haryana (16.6m depth)
+   - Stable states: Odisha (3.6m depth) and Bihar (4.2m depth)
+   - Strong seasonal pattern: Q3 monsoon reduces water depth by 14% compared to Q2
 
-5. **Deep Learning Limitations**:
-   - RNN models (GRU, LSTM) underperformed on this dataset
-   - Likely due to limited time series length (28 quarters)
-   - Simpler models more effective for this scale
+5. **Model Insights**:
+   - Tree-based models (XGBoost, Random Forest) significantly outperform deep learning
+   - Deep learning models underperform on tabular data with limited time series length
+   - All models show good generalization (low train-test gap)
 
-
-
-## Key Notebooks Description (Industry Standard - 5 Notebooks)
+## Key Notebooks
 
 1. **01-data-collection.ipynb**: Raw data loading, validation, and initial inspection
-   - Loads CSV files from multiple sources
-   - Data source documentation
-   - Initial quality checks
-
 2. **02-data-preprocessing.ipynb**: Data cleaning, transformation, and feature engineering
-   - Handles missing values and outliers
-   - Creates lag features and rolling statistics
-   - Generates processed datasets for modeling
+3. **03-EDA.ipynb**: Exploratory Data Analysis with statistical summaries, visualizations, and clustering
+4. **04-modeling.ipynb**: Model development (7+ models: ML, Deep Learning, Time Series)
+5. **05-evaluation-and-analysis.ipynb**: Comprehensive model comparison, validation, and final recommendations
 
-3. **03-EDA.ipynb**: Exploratory Data Analysis
-   - Statistical summaries and visualizations
-   - Time series decomposition and trend analysis
-   - Correlation analysis
-   - State clustering and pattern identification
-   - Consolidated from: EDA, Time Series Analysis, Clustering notebooks
-
-4. **04-modeling.ipynb**: Model Development (All 7+ Models)
-   - Machine Learning: Linear, Polynomial, Random Forest, XGBoost
-   - Deep Learning: LSTM, GRU, Bidirectional LSTM
-   - Time Series: SARIMA
-   - Foundation Models: Transformer (TSFM)
-   - State-level forecasting
-   - Consolidated from: ML Models, Deep Learning, Foundation Models, State Forecasting notebooks
-
-5. **05-evaluation-and-analysis.ipynb**: Model Evaluation and Final Analysis
-   - Comprehensive model comparison (all 7 models)
-   - Forecast verification and validation
-   - Performance metrics (RMSE, MAE, R², MAPE)
-   - Visualizations and final recommendations
-   - Consolidated from: Forecast Verification, Comprehensive Comparison notebooks
-
-## Results and Outputs
+## Outputs
 
 All results are saved in the `reports/` directory:
-- **CSV files**: Detailed metrics and predictions
-- **PNG files**: Visualization plots (300 DPI)
-- **Markdown files**: Analysis summaries and documentation
+- **Models**: Trained model files in `models/` directory
+- **Visualizations**: Performance charts and analysis plots in `visualizations/`
+- **Reports**: Detailed analysis summaries in markdown format
 
 ## Technologies Used
 
@@ -189,36 +102,17 @@ All results are saved in the `reports/` directory:
 - **Machine Learning**: scikit-learn, XGBoost
 - **Deep Learning**: TensorFlow/Keras
 - **Time Series**: statsmodels
-- **Foundation Models**: PyTorch, transformers
+- **Foundation Models**: PyTorch
 
 ## Future Work
 
-1. **Data Enhancement**:
-   - Incorporate more recent data (2021-2024)
-   - Add soil moisture and land use features
-   - Include aquifer characteristics
-
-2. **Model Improvements**:
-   - Ensemble methods combining multiple models
-   - Attention mechanisms for deep learning
-   - Transfer learning from similar regions
-
-3. **Deployment**:
-   - Web dashboard for real-time predictions
-   - API for model serving
-   - Mobile application for field workers
-
-4. **Advanced Analytics**:
-   - Anomaly detection for critical drops
-   - Scenario analysis (drought, monsoon variations)
-   - Policy recommendation system
-
-
-
+- Incorporate more recent data (2021-2024)
+- Deploy XGBoost model to production dashboard
+- Implement cluster-specific models for improved accuracy
+- Add real-time rainfall forecast integration
+- Develop anomaly detection for critical water level drops
 
 ## Acknowledgments
 
 - **Data Sources**: Central Ground Water Board (CGWB), India Meteorological Department (IMD)
 - **Inspiration**: Sustainable Development Goals (SDG 6: Clean Water and Sanitation)
-- **Tools**: Jupyter, Python, TensorFlow, scikit-learn
-
