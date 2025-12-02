@@ -1,0 +1,566 @@
+district,seasonal_cluster
+Andaman And Nicobar Islands_North And Middle Andaman,0
+Andaman And Nicobar Islands_South Andamans,0
+Andhra Pradesh_Ananthapuramu,3
+Andhra Pradesh_Chittoor,0
+Andhra Pradesh_East Godavari,0
+Andhra Pradesh_Guntur,0
+Andhra Pradesh_Krishna,0
+Andhra Pradesh_Kurnool,0
+Andhra Pradesh_Prakasam,0
+Andhra Pradesh_Sri Potti Sriramulu Nellore,0
+Andhra Pradesh_Srikakulam,0
+Andhra Pradesh_Visakhapatnam,0
+Andhra Pradesh_Vizianagaram,0
+Andhra Pradesh_West Godavari,0
+Andhra Pradesh_Y.S.R.,3
+Arunachal Pradesh_Changlang,0
+Arunachal Pradesh_East Siang,0
+Arunachal Pradesh_Lohit,0
+Arunachal Pradesh_Tirap,0
+Assam_Baksa,0
+Assam_Barpeta,0
+Assam_Bongaigaon,0
+Assam_Cachar,0
+Assam_Chirang,0
+Assam_Darrang,0
+Assam_Dhemaji,0
+Assam_Dhubri,0
+Assam_Dibrugarh,0
+Assam_Goalpara,0
+Assam_Golaghat,0
+Assam_Hailakandi,0
+Assam_Jorhat,0
+Assam_Kamrup,0
+Assam_Kamrup Metro,0
+Assam_Karbi Anglong,0
+Assam_Karimganj,0
+Assam_Kokrajhar,3
+Assam_Lakhimpur,0
+Assam_Marigaon,0
+Assam_Nagaon,0
+Assam_Nalbari,0
+Assam_Sivasagar,0
+Assam_Sonitpur,0
+Assam_Tinsukia,0
+Assam_Udalguri,0
+Bihar_Araria,0
+Bihar_Arwal,0
+Bihar_Aurangabad,0
+Bihar_Banka,0
+Bihar_Begusarai,0
+Bihar_Bhagalpur,0
+Bihar_Bhojpur,0
+Bihar_Buxar,0
+Bihar_Darbhanga,0
+Bihar_Gaya,0
+Bihar_Gopalganj,0
+Bihar_Jamui,0
+Bihar_Jehanabad,0
+Bihar_Kaimur (Bhabua),0
+Bihar_Katihar,0
+Bihar_Khagaria,0
+Bihar_Kishanganj,0
+Bihar_Lakhisarai,0
+Bihar_Madhepura,0
+Bihar_Madhubani,0
+Bihar_Munger,0
+Bihar_Muzaffarpur,0
+Bihar_Nalanda,0
+Bihar_Nawada,0
+Bihar_Pashchim Champaran,0
+Bihar_Patna,0
+Bihar_Purbi Champaran,0
+Bihar_Purnia,0
+Bihar_Rohtas,0
+Bihar_Saharsa,0
+Bihar_Samastipur,0
+Bihar_Saran,0
+Bihar_Sheikhpura,0
+Bihar_Sheohar,0
+Bihar_Sitamarhi,0
+Bihar_Siwan,0
+Bihar_Supaul,0
+Bihar_Vaishali,0
+Chandigarh_Chandigarh,1
+Chhattisgarh_Bastar,0
+Chhattisgarh_Bilaspur,0
+Chhattisgarh_Dakshin Bastar Dantewada,0
+Chhattisgarh_Dhamtari,0
+Chhattisgarh_Durg,0
+Chhattisgarh_Janjgir-Champa,0
+Chhattisgarh_Jashpur,0
+Chhattisgarh_Kabeerdham,3
+Chhattisgarh_Korba,0
+Chhattisgarh_Korea,0
+Chhattisgarh_Mahasamund,0
+Chhattisgarh_Raigarh,0
+Chhattisgarh_Raipur,0
+Chhattisgarh_Rajnandgaon,0
+Chhattisgarh_Surguja,0
+Chhattisgarh_Uttar Bastar Kanker,0
+Delhi_Central,0
+Delhi_East,3
+Delhi_New Delhi,3
+Delhi_North,0
+Delhi_North East,0
+Delhi_North West,0
+Delhi_South,1
+Delhi_South West,3
+Delhi_West,3
+Goa_North Goa,0
+Goa_South Goa,0
+Gujarat_Ahmedabad,3
+Gujarat_Amreli,3
+Gujarat_Anand,3
+Gujarat_Banas Kantha,1
+Gujarat_Bharuch,0
+Gujarat_Bhavnagar,3
+Gujarat_Dahod,0
+Gujarat_Dangs,0
+Gujarat_Gandhinagar,2
+Gujarat_Jamnagar,0
+Gujarat_Junagadh,3
+Gujarat_Kachchh,3
+Gujarat_Kheda,0
+Gujarat_Mahesana,1
+Gujarat_Narmada,0
+Gujarat_Navsari,0
+Gujarat_Panch Mahals,0
+Gujarat_Patan,1
+Gujarat_Porbandar,3
+Gujarat_Rajkot,0
+Gujarat_Sabar Kantha,3
+Gujarat_Surat,0
+Gujarat_Surendranagar,0
+Gujarat_Tapi,0
+Gujarat_Vadodara,3
+Gujarat_Valsad,0
+Haryana_Ambala,3
+Haryana_Bhiwani,3
+Haryana_Faridabad,1
+Haryana_Fatehabad,3
+Haryana_Gurugram,1
+Haryana_Hisar,0
+Haryana_Jhajjar,0
+Haryana_Jind,3
+Haryana_Kaithal,1
+Haryana_Karnal,1
+Haryana_Kurukshetra,1
+Haryana_Mahendragarh,1
+Haryana_Nuh,0
+Haryana_Palwal,0
+Haryana_Panchkula,3
+Haryana_Panipat,3
+Haryana_Rewari,1
+Haryana_Rohtak,0
+Haryana_Sirsa,3
+Haryana_Sonipat,3
+Haryana_Yamunanagar,3
+Himachal Pradesh_Hamirpur,0
+Himachal Pradesh_Kangra,0
+Himachal Pradesh_Kullu,0
+Himachal Pradesh_Mandi,0
+Himachal Pradesh_Sirmaur,3
+Himachal Pradesh_Solan,3
+Himachal Pradesh_Una,0
+Jammu And Kashmir_Anantnag,3
+Jammu And Kashmir_Jammu,0
+Jammu And Kashmir_Kathua,0
+Jammu And Kashmir_Rajouri,0
+Jammu And Kashmir_Udhampur,0
+Jharkhand_Bokaro,0
+Jharkhand_Chatra,0
+Jharkhand_Deoghar,0
+Jharkhand_Dhanbad,0
+Jharkhand_Dumka,0
+Jharkhand_East Singhbum,0
+Jharkhand_Garhwa,0
+Jharkhand_Giridih,0
+Jharkhand_Godda,0
+Jharkhand_Gumla,0
+Jharkhand_Hazaribagh,0
+Jharkhand_Jamtara,0
+Jharkhand_Khunti,0
+Jharkhand_Koderma,0
+Jharkhand_Latehar,0
+Jharkhand_Lohardaga,0
+Jharkhand_Pakur,0
+Jharkhand_Palamu,0
+Jharkhand_Ramgarh,0
+Jharkhand_Ranchi,0
+Jharkhand_Sahebganj,0
+Jharkhand_Saraikela Kharsawan,0
+Jharkhand_Simdega,0
+Jharkhand_West Singhbhum,0
+Karnataka_Bagalkote,0
+Karnataka_Ballari,0
+Karnataka_Belagavi,0
+Karnataka_Bengaluru Rural,3
+Karnataka_Bengaluru Urban,3
+Karnataka_Bidar,0
+Karnataka_Chamarajanagara,3
+Karnataka_Chikkaballapura,3
+Karnataka_Chikkamagaluru,0
+Karnataka_Chitradurga,3
+Karnataka_Dakshina Kannada,0
+Karnataka_Davangere,0
+Karnataka_Dharwad,3
+Karnataka_Gadag,3
+Karnataka_Hassan,0
+Karnataka_Haveri,0
+Karnataka_Kalaburagi,0
+Karnataka_Kodagu,0
+Karnataka_Kolar,3
+Karnataka_Koppal,0
+Karnataka_Mandya,0
+Karnataka_Mysuru,0
+Karnataka_Raichur,0
+Karnataka_Ramanagara,3
+Karnataka_Shivamogga,0
+Karnataka_Tumakuru,3
+Karnataka_Udupi,0
+Karnataka_Uttara Kannada,0
+Karnataka_Vijayapura,0
+Karnataka_Yadgir,0
+Kerala_Alappuzha,0
+Kerala_Ernakulam,0
+Kerala_Idukki,3
+Kerala_Kannur,0
+Kerala_Kasaragod,3
+Kerala_Kollam,0
+Kerala_Kottayam,0
+Kerala_Kozhikode,0
+Kerala_Malappuram,0
+Kerala_Palakkad,0
+Kerala_Pathanamthitta,0
+Kerala_Thiruvananthapuram,3
+Kerala_Thrissur,0
+Kerala_Wayanad,0
+Madhya Pradesh_Alirajpur,0
+Madhya Pradesh_Anuppur,3
+Madhya Pradesh_Ashoknagar,0
+Madhya Pradesh_Balaghat,0
+Madhya Pradesh_Barwani,3
+Madhya Pradesh_Betul,0
+Madhya Pradesh_Bhind,3
+Madhya Pradesh_Bhopal,0
+Madhya Pradesh_Burhanpur,0
+Madhya Pradesh_Chhatarpur,0
+Madhya Pradesh_Chhindwara,0
+Madhya Pradesh_Damoh,0
+Madhya Pradesh_Datia,3
+Madhya Pradesh_Dewas,3
+Madhya Pradesh_Dhar,3
+Madhya Pradesh_Dindori,0
+Madhya Pradesh_Guna,3
+Madhya Pradesh_Gwalior,3
+Madhya Pradesh_Harda,0
+Madhya Pradesh_Indore,3
+Madhya Pradesh_Jabalpur,0
+Madhya Pradesh_Jhabua,0
+Madhya Pradesh_Katni,0
+Madhya Pradesh_Khandwa (East Nimar),0
+Madhya Pradesh_Khargone (West Nimar),0
+Madhya Pradesh_Mandla,0
+Madhya Pradesh_Mandsaur,3
+Madhya Pradesh_Morena,3
+Madhya Pradesh_Narmadapuram,0
+Madhya Pradesh_Narsimhapur,0
+Madhya Pradesh_Neemuch,0
+Madhya Pradesh_Panna,0
+Madhya Pradesh_Raisen,0
+Madhya Pradesh_Rajgarh,3
+Madhya Pradesh_Ratlam,3
+Madhya Pradesh_Rewa,0
+Madhya Pradesh_Sagar,0
+Madhya Pradesh_Satna,0
+Madhya Pradesh_Sehore,3
+Madhya Pradesh_Seoni,0
+Madhya Pradesh_Shahdol,0
+Madhya Pradesh_Shajapur,0
+Madhya Pradesh_Sheopur,3
+Madhya Pradesh_Shivpuri,3
+Madhya Pradesh_Sidhi,0
+Madhya Pradesh_Singrauli,0
+Madhya Pradesh_Tikamgarh,0
+Madhya Pradesh_Ujjain,0
+Madhya Pradesh_Umaria,0
+Madhya Pradesh_Vidisha,0
+Maharashtra_Ahmednagar,3
+Maharashtra_Akola,3
+Maharashtra_Amravati,0
+Maharashtra_Beed,0
+Maharashtra_Bhandara,0
+Maharashtra_Buldhana,0
+Maharashtra_Chandrapur,0
+Maharashtra_Chhatrapati Sambhajinagar,0
+Maharashtra_Dharashiv,0
+Maharashtra_Dhule,0
+Maharashtra_Gadchiroli,0
+Maharashtra_Gondia,0
+Maharashtra_Hingoli,0
+Maharashtra_Jalgaon,3
+Maharashtra_Jalna,0
+Maharashtra_Kolhapur,0
+Maharashtra_Latur,3
+Maharashtra_Mumbai,0
+Maharashtra_Mumbai Suburban,0
+Maharashtra_Nagpur,0
+Maharashtra_Nanded,0
+Maharashtra_Nandurbar,0
+Maharashtra_Nashik,0
+Maharashtra_Parbhani,3
+Maharashtra_Pune,0
+Maharashtra_Raigad,0
+Maharashtra_Ratnagiri,0
+Maharashtra_Sangli,0
+Maharashtra_Satara,0
+Maharashtra_Sindhudurg,0
+Maharashtra_Solapur,0
+Maharashtra_Thane,0
+Maharashtra_Wardha,0
+Maharashtra_Washim,0
+Maharashtra_Yavatmal,0
+Manipur_Imphal East,0
+Meghalaya_East Garo Hills,0
+Meghalaya_East Khasi Hills,0
+Meghalaya_Ri Bhoi,0
+Meghalaya_South Garo Hills,0
+Meghalaya_West Garo Hills,0
+Meghalaya_West Jaintia Hills,0
+Meghalaya_West Khasi Hills,0
+Nagaland_Dimapur,0
+Nagaland_Kohima,0
+Nagaland_Mokokchung,0
+Nagaland_Mon,0
+Nagaland_Wokha,0
+Odisha_Anugul,0
+Odisha_Balangir,0
+Odisha_Baleshwar,0
+Odisha_Bargarh,0
+Odisha_Bhadrak,0
+Odisha_Boudh,0
+Odisha_Cuttack,0
+Odisha_Deogarh,0
+Odisha_Dhenkanal,0
+Odisha_Gajapati,0
+Odisha_Ganjam,0
+Odisha_Jagatsinghapur,0
+Odisha_Jajapur,0
+Odisha_Jharsuguda,0
+Odisha_Kalahandi,0
+Odisha_Kandhamal,0
+Odisha_Kendrapara,0
+Odisha_Kendujhar,0
+Odisha_Khordha,0
+Odisha_Koraput,0
+Odisha_Malkangiri,0
+Odisha_Mayurbhanj,0
+Odisha_Nabarangpur,0
+Odisha_Nayagarh,0
+Odisha_Nuapada,0
+Odisha_Puri,0
+Odisha_Rayagada,0
+Odisha_Sambalpur,0
+Odisha_Sonepur,0
+Odisha_Sundargarh,0
+Puducherry_Karaikal,0
+Puducherry_Pondicherry,3
+Puducherry_Yanam,0
+Punjab_Amritsar,3
+Punjab_Barnala,1
+Punjab_Bathinda,3
+Punjab_Faridkot,0
+Punjab_Fatehgarh Sahib,1
+Punjab_Ferozepur,0
+Punjab_Gurdaspur,0
+Punjab_Hoshiarpur,3
+Punjab_Jalandhar,1
+Punjab_Kapurthala,3
+Punjab_Ludhiana,3
+Punjab_Mansa,3
+Punjab_Moga,1
+Punjab_Patiala,1
+Punjab_Rupnagar,3
+Punjab_S.A.S Nagar,3
+Punjab_Sangrur,1
+Punjab_Shahid Bhagat Singh Nagar,3
+Punjab_Sri Muktsar Sahib,0
+Punjab_Tarn Taran,3
+Rajasthan_Ajmer,0
+Rajasthan_Alwar,1
+Rajasthan_Banswara,0
+Rajasthan_Baran,0
+Rajasthan_Barmer,1
+Rajasthan_Bharatpur,3
+Rajasthan_Bhilwara,3
+Rajasthan_Bikaner,1
+Rajasthan_Bundi,0
+Rajasthan_Chittorgarh,0
+Rajasthan_Churu,1
+Rajasthan_Dausa,1
+Rajasthan_Dholpur,3
+Rajasthan_Dungarpur,0
+Rajasthan_Ganganagar,3
+Rajasthan_Hanumangarh,3
+Rajasthan_Jaipur,1
+Rajasthan_Jaisalmer,1
+Rajasthan_Jalore,1
+Rajasthan_Jhalawar,0
+Rajasthan_Jhunjhunu,2
+Rajasthan_Jodhpur,1
+Rajasthan_Karauli,3
+Rajasthan_Kota,0
+Rajasthan_Nagaur,1
+Rajasthan_Pali,3
+Rajasthan_Pratapgarh,0
+Rajasthan_Rajsamand,0
+Rajasthan_Sawai Madhopur,0
+Rajasthan_Sikar,1
+Rajasthan_Sirohi,3
+Rajasthan_Tonk,0
+Rajasthan_Udaipur,0
+Tamil Nadu_Ariyalur,0
+Tamil Nadu_Chennai,0
+Tamil Nadu_Coimbatore,3
+Tamil Nadu_Cuddalore,3
+Tamil Nadu_Dharmapuri,3
+Tamil Nadu_Dindigul,3
+Tamil Nadu_Erode,3
+Tamil Nadu_Kancheepuram,0
+Tamil Nadu_Kanniyakumari,0
+Tamil Nadu_Karur,0
+Tamil Nadu_Krishnagiri,3
+Tamil Nadu_Madurai,3
+Tamil Nadu_Nagapattinam,0
+Tamil Nadu_Namakkal,3
+Tamil Nadu_Perambalur,0
+Tamil Nadu_Pudukkottai,0
+Tamil Nadu_Ramanathapuram,0
+Tamil Nadu_Salem,3
+Tamil Nadu_Sivaganga,3
+Tamil Nadu_Thanjavur,0
+Tamil Nadu_The Nilgiris,0
+Tamil Nadu_Theni,3
+Tamil Nadu_Thiruvallur,0
+Tamil Nadu_Thiruvarur,0
+Tamil Nadu_Thoothukkudi,3
+Tamil Nadu_Tiruchirappalli,0
+Tamil Nadu_Tirunelveli,0
+Tamil Nadu_Tiruppur,0
+Tamil Nadu_Tiruvannamalai,0
+Tamil Nadu_Vellore,3
+Tamil Nadu_Viluppuram,0
+Tamil Nadu_Virudhunagar,0
+Telangana_Adilabad,0
+Telangana_Hyderabad,3
+Telangana_Karimnagar,0
+Telangana_Khammam,0
+Telangana_Mahabubnagar,3
+Telangana_Medak,1
+Telangana_Nalgonda,0
+Telangana_Nizamabad,3
+Telangana_Ranga Reddy,3
+Telangana_Warangal,0
+The Dadra And Nagar Haveli And Daman And Diu_Dadra And Nagar Haveli,0
+The Dadra And Nagar Haveli And Daman And Diu_Daman,0
+The Dadra And Nagar Haveli And Daman And Diu_Diu,0
+Tripura_Dhalai,0
+Tripura_North Tripura,0
+Tripura_South Tripura,0
+Tripura_West Tripura,0
+Uttar Pradesh_Agra,3
+Uttar Pradesh_Aligarh,0
+Uttar Pradesh_Ambedkar Nagar,0
+Uttar Pradesh_Amroha,3
+Uttar Pradesh_Auraiya,0
+Uttar Pradesh_Ayodhya,0
+Uttar Pradesh_Azamgarh,0
+Uttar Pradesh_Baghpat,1
+Uttar Pradesh_Bahraich,0
+Uttar Pradesh_Ballia,0
+Uttar Pradesh_Balrampur,0
+Uttar Pradesh_Banda,0
+Uttar Pradesh_Barabanki,0
+Uttar Pradesh_Bareilly,0
+Uttar Pradesh_Basti,0
+Uttar Pradesh_Bhadohi,0
+Uttar Pradesh_Bijnor,0
+Uttar Pradesh_Budaun,3
+Uttar Pradesh_Bulandshahr,0
+Uttar Pradesh_Chandauli,0
+Uttar Pradesh_Chitrakoot,3
+Uttar Pradesh_Deoria,0
+Uttar Pradesh_Etah,0
+Uttar Pradesh_Etawah,3
+Uttar Pradesh_Farrukhabad,3
+Uttar Pradesh_Fatehpur,3
+Uttar Pradesh_Firozabad,3
+Uttar Pradesh_Gautam Buddha Nagar,3
+Uttar Pradesh_Ghaziabad,3
+Uttar Pradesh_Ghazipur,0
+Uttar Pradesh_Gonda,0
+Uttar Pradesh_Gorakhpur,0
+Uttar Pradesh_Hamirpur,0
+Uttar Pradesh_Hardoi,0
+Uttar Pradesh_Hathras,3
+Uttar Pradesh_Jalaun,0
+Uttar Pradesh_Jaunpur,0
+Uttar Pradesh_Jhansi,0
+Uttar Pradesh_Kannauj,3
+Uttar Pradesh_Kanpur Dehat,3
+Uttar Pradesh_Kanpur Nagar,0
+Uttar Pradesh_Kasganj,0
+Uttar Pradesh_Kaushambi,3
+Uttar Pradesh_Kheri,0
+Uttar Pradesh_Kushi Nagar,0
+Uttar Pradesh_Lalitpur,0
+Uttar Pradesh_Lucknow,3
+Uttar Pradesh_Maharajganj,0
+Uttar Pradesh_Mahoba,0
+Uttar Pradesh_Mainpuri,0
+Uttar Pradesh_Mathura,0
+Uttar Pradesh_Mau,0
+Uttar Pradesh_Meerut,3
+Uttar Pradesh_Mirzapur,0
+Uttar Pradesh_Moradabad,3
+Uttar Pradesh_Muzaffarnagar,3
+Uttar Pradesh_Pilibhit,0
+Uttar Pradesh_Pratapgarh,0
+Uttar Pradesh_Prayagraj,0
+Uttar Pradesh_Rae Bareli,0
+Uttar Pradesh_Rampur,0
+Uttar Pradesh_Saharanpur,3
+Uttar Pradesh_Sant Kabeer Nagar,0
+Uttar Pradesh_Shahjahanpur,0
+Uttar Pradesh_Shravasti,0
+Uttar Pradesh_Siddharth Nagar,0
+Uttar Pradesh_Sitapur,0
+Uttar Pradesh_Sonbhadra,0
+Uttar Pradesh_Sultanpur,0
+Uttar Pradesh_Unnao,0
+Uttar Pradesh_Varanasi,3
+Uttarakhand_Champawat,3
+Uttarakhand_Dehradun,3
+Uttarakhand_Haridwar,0
+Uttarakhand_Nainital,1
+Uttarakhand_Udam Singh Nagar,0
+West Bengal_Bankura,0
+West Bengal_Birbhum,0
+West Bengal_Cooch Behar,0
+West Bengal_Dakshin Dinajpur,0
+West Bengal_Darjeeling,0
+West Bengal_Hooghly,3
+West Bengal_Howrah,0
+West Bengal_Jalpaiguri,0
+West Bengal_Malda,0
+West Bengal_Murshidabad,3
+West Bengal_Nadia,0
+West Bengal_North 24 Parganas,0
+West Bengal_Paschim Bardhaman,0
+West Bengal_Paschim Medinipur,0
+West Bengal_Purba Medinipur,3
+West Bengal_Purulia,0
+West Bengal_South 24 Parganas,0
+West Bengal_Uttar Dinajpur,0

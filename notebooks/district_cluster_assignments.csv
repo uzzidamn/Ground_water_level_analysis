@@ -1,0 +1,566 @@
+district,cluster,state_first,basin_first
+Andaman And Nicobar Islands_North And Middle Andaman,0,Andaman And Nicobar Islands,Drainage Area Of Andaman And Nicobar Islands Basin
+Andaman And Nicobar Islands_South Andamans,0,Andaman And Nicobar Islands,Drainage Area Of Andaman And Nicobar Islands Basin
+Andhra Pradesh_Ananthapuramu,0,Andhra Pradesh,Krishna
+Andhra Pradesh_Chittoor,0,Andhra Pradesh,East Flowing Rivers Between Pennar And Kanyakumari
+Andhra Pradesh_East Godavari,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Guntur,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Krishna,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Kurnool,0,Andhra Pradesh,Krishna
+Andhra Pradesh_Prakasam,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Sri Potti Sriramulu Nellore,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Srikakulam,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Visakhapatnam,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Vizianagaram,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_West Godavari,0,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Andhra Pradesh_Y.S.R.,0,Andhra Pradesh,East Flowing Rivers Between Pennar And Kanyakumari
+Arunachal Pradesh_Changlang,0,Arunachal Pradesh,Brahamaputra
+Arunachal Pradesh_East Siang,0,Arunachal Pradesh,Brahamaputra
+Arunachal Pradesh_Lohit,0,Arunachal Pradesh,Brahamaputra
+Arunachal Pradesh_Tirap,0,Arunachal Pradesh,Brahamaputra
+Assam_Baksa,0,Assam,Brahamaputra
+Assam_Barpeta,0,Assam,Brahamaputra
+Assam_Bongaigaon,0,Assam,Brahamaputra
+Assam_Cachar,0,Assam,Barak And Others
+Assam_Chirang,0,Assam,Brahamaputra
+Assam_Darrang,0,Assam,Brahamaputra
+Assam_Dhemaji,0,Assam,Brahamaputra
+Assam_Dhubri,0,Assam,Brahamaputra
+Assam_Dibrugarh,0,Assam,Brahamaputra
+Assam_Goalpara,0,Assam,Brahamaputra
+Assam_Golaghat,0,Assam,Brahamaputra
+Assam_Hailakandi,0,Assam,Barak And Others
+Assam_Jorhat,0,Assam,Brahamaputra
+Assam_Kamrup,0,Assam,Brahamaputra
+Assam_Kamrup Metro,0,Assam,Brahamaputra
+Assam_Karbi Anglong,0,Assam,Brahamaputra
+Assam_Karimganj,0,Assam,Barak And Others
+Assam_Kokrajhar,0,Assam,Brahamaputra
+Assam_Lakhimpur,0,Assam,Brahamaputra
+Assam_Marigaon,0,Assam,Brahamaputra
+Assam_Nagaon,0,Assam,Brahamaputra
+Assam_Nalbari,0,Assam,Brahamaputra
+Assam_Sivasagar,0,Assam,Brahamaputra
+Assam_Sonitpur,0,Assam,Brahamaputra
+Assam_Tinsukia,0,Assam,Brahamaputra
+Assam_Udalguri,0,Assam,Brahamaputra
+Bihar_Araria,0,Bihar,Ganga
+Bihar_Arwal,0,Bihar,Ganga
+Bihar_Aurangabad,0,Bihar,Ganga
+Bihar_Banka,0,Bihar,Ganga
+Bihar_Begusarai,0,Bihar,Ganga
+Bihar_Bhagalpur,0,Bihar,Ganga
+Bihar_Bhojpur,0,Bihar,Ganga
+Bihar_Buxar,0,Bihar,Ganga
+Bihar_Darbhanga,0,Bihar,Ganga
+Bihar_Gaya,0,Bihar,Ganga
+Bihar_Gopalganj,0,Bihar,Ganga
+Bihar_Jamui,0,Bihar,Ganga
+Bihar_Jehanabad,0,Bihar,Ganga
+Bihar_Kaimur (Bhabua),0,Bihar,Ganga
+Bihar_Katihar,0,Bihar,Ganga
+Bihar_Khagaria,0,Bihar,Ganga
+Bihar_Kishanganj,0,Bihar,Ganga
+Bihar_Lakhisarai,0,Bihar,Ganga
+Bihar_Madhepura,0,Bihar,Ganga
+Bihar_Madhubani,0,Bihar,Ganga
+Bihar_Munger,0,Bihar,Ganga
+Bihar_Muzaffarpur,0,Bihar,Ganga
+Bihar_Nalanda,0,Bihar,Ganga
+Bihar_Nawada,0,Bihar,Ganga
+Bihar_Pashchim Champaran,0,Bihar,Ganga
+Bihar_Patna,0,Bihar,Ganga
+Bihar_Purbi Champaran,0,Bihar,Ganga
+Bihar_Purnia,0,Bihar,Ganga
+Bihar_Rohtas,0,Bihar,Ganga
+Bihar_Saharsa,0,Bihar,Ganga
+Bihar_Samastipur,0,Bihar,Ganga
+Bihar_Saran,0,Bihar,Ganga
+Bihar_Sheikhpura,0,Bihar,Ganga
+Bihar_Sheohar,0,Bihar,Ganga
+Bihar_Sitamarhi,0,Bihar,Ganga
+Bihar_Siwan,0,Bihar,Ganga
+Bihar_Supaul,0,Bihar,Ganga
+Bihar_Vaishali,0,Bihar,Ganga
+Chandigarh_Chandigarh,1,Chandigarh,Indus (Up To Border)
+Chhattisgarh_Bastar,0,Chhattisgarh,Godavari
+Chhattisgarh_Bilaspur,0,Chhattisgarh,Ganga
+Chhattisgarh_Dakshin Bastar Dantewada,0,Chhattisgarh,Godavari
+Chhattisgarh_Dhamtari,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Durg,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Janjgir-Champa,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Jashpur,0,Chhattisgarh,Brahmani And Baitarni
+Chhattisgarh_Kabeerdham,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Korba,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Korea,0,Chhattisgarh,Ganga
+Chhattisgarh_Mahasamund,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Raigarh,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Raipur,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Rajnandgaon,0,Chhattisgarh,Mahanadi
+Chhattisgarh_Surguja,0,Chhattisgarh,Ganga
+Chhattisgarh_Uttar Bastar Kanker,0,Chhattisgarh,Godavari
+Delhi_Central,1,Delhi,Ganga
+Delhi_East,0,Delhi,Ganga
+Delhi_New Delhi,0,Delhi,Ganga
+Delhi_North,0,Delhi,Ganga
+Delhi_North East,1,Delhi,Ganga
+Delhi_North West,0,Delhi,Ganga
+Delhi_South,1,Delhi,Ganga
+Delhi_South West,0,Delhi,Ganga
+Delhi_West,0,Delhi,Ganga
+Goa_North Goa,0,Goa,West Flowing Rivers From Tapi To Tadri
+Goa_South Goa,0,Goa,West Flowing Rivers From Tapi To Tadri
+Gujarat_Ahmedabad,1,Gujarat,Sabarmati
+Gujarat_Amreli,0,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Gujarat_Anand,0,Gujarat,Mahi
+Gujarat_Banas Kantha,1,Gujarat,Sabarmati
+Gujarat_Bharuch,0,Gujarat,Mahi
+Gujarat_Bhavnagar,1,Gujarat,Sabarmati
+Gujarat_Dahod,0,Gujarat,Mahi
+Gujarat_Dangs,0,Gujarat,West Flowing Rivers From Tapi To Tadri
+Gujarat_Gandhinagar,1,Gujarat,Sabarmati
+Gujarat_Jamnagar,0,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Gujarat_Junagadh,0,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Gujarat_Kachchh,0,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Gujarat_Kheda,0,Gujarat,Mahi
+Gujarat_Mahesana,1,Gujarat,Sabarmati
+Gujarat_Narmada,0,Gujarat,Narmada
+Gujarat_Navsari,0,Gujarat,West Flowing Rivers From Tapi To Tadri
+Gujarat_Panch Mahals,0,Gujarat,Mahi
+Gujarat_Patan,1,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Gujarat_Porbandar,0,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Gujarat_Rajkot,0,Gujarat,Sabarmati
+Gujarat_Sabar Kantha,0,Gujarat,Sabarmati
+Gujarat_Surat,0,Gujarat,Narmada
+Gujarat_Surendranagar,0,Gujarat,Sabarmati
+Gujarat_Tapi,0,Gujarat,Tapi
+Gujarat_Vadodara,0,Gujarat,Mahi
+Gujarat_Valsad,0,Gujarat,West Flowing Rivers From Tapi To Tadri
+Haryana_Ambala,0,Haryana,Indus (Up To Border)
+Haryana_Bhiwani,0,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Faridabad,1,Haryana,Ganga
+Haryana_Fatehabad,1,Haryana,Indus (Up To Border)
+Haryana_Gurugram,1,Haryana,Ganga
+Haryana_Hisar,0,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Jhajjar,0,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Jind,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Kaithal,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Karnal,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Kurukshetra,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Mahendragarh,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Nuh,0,Haryana,Ganga
+Haryana_Palwal,0,Haryana,Ganga
+Haryana_Panchkula,0,Haryana,Indus (Up To Border)
+Haryana_Panipat,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Rewari,1,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Rohtak,0,Haryana,Area Of Inland Drainage In Rajasthan
+Haryana_Sirsa,0,Haryana,Indus (Up To Border)
+Haryana_Sonipat,0,Haryana,Ganga
+Haryana_Yamunanagar,0,Haryana,Ganga
+Himachal Pradesh_Hamirpur,0,Himachal Pradesh,Indus (Up To Border)
+Himachal Pradesh_Kangra,0,Himachal Pradesh,Indus (Up To Border)
+Himachal Pradesh_Kullu,0,Himachal Pradesh,Indus (Up To Border)
+Himachal Pradesh_Mandi,0,Himachal Pradesh,Indus (Up To Border)
+Himachal Pradesh_Sirmaur,0,Himachal Pradesh,Ganga
+Himachal Pradesh_Solan,0,Himachal Pradesh,Indus (Up To Border)
+Himachal Pradesh_Una,0,Himachal Pradesh,Indus (Up To Border)
+Jammu And Kashmir_Anantnag,0,Jammu And Kashmir,Indus (Up To Border)
+Jammu And Kashmir_Jammu,0,Jammu And Kashmir,Indus (Up To Border)
+Jammu And Kashmir_Kathua,0,Jammu And Kashmir,Indus (Up To Border)
+Jammu And Kashmir_Rajouri,0,Jammu And Kashmir,Indus (Up To Border)
+Jammu And Kashmir_Udhampur,0,Jammu And Kashmir,Indus (Up To Border)
+Jharkhand_Bokaro,0,Jharkhand,Ganga
+Jharkhand_Chatra,0,Jharkhand,Ganga
+Jharkhand_Deoghar,0,Jharkhand,Ganga
+Jharkhand_Dhanbad,0,Jharkhand,Ganga
+Jharkhand_Dumka,0,Jharkhand,Ganga
+Jharkhand_East Singhbum,0,Jharkhand,Subernarekha
+Jharkhand_Garhwa,0,Jharkhand,Ganga
+Jharkhand_Giridih,0,Jharkhand,Ganga
+Jharkhand_Godda,0,Jharkhand,Ganga
+Jharkhand_Gumla,0,Jharkhand,Brahmani And Baitarni
+Jharkhand_Hazaribagh,0,Jharkhand,Ganga
+Jharkhand_Jamtara,0,Jharkhand,Ganga
+Jharkhand_Khunti,0,Jharkhand,Brahmani And Baitarni
+Jharkhand_Koderma,0,Jharkhand,Ganga
+Jharkhand_Latehar,0,Jharkhand,Ganga
+Jharkhand_Lohardaga,0,Jharkhand,Brahmani And Baitarni
+Jharkhand_Pakur,0,Jharkhand,Ganga
+Jharkhand_Palamu,0,Jharkhand,Ganga
+Jharkhand_Ramgarh,0,Jharkhand,Ganga
+Jharkhand_Ranchi,0,Jharkhand,Brahmani And Baitarni
+Jharkhand_Sahebganj,0,Jharkhand,Ganga
+Jharkhand_Saraikela Kharsawan,0,Jharkhand,Subernarekha
+Jharkhand_Simdega,0,Jharkhand,Brahmani And Baitarni
+Jharkhand_West Singhbhum,0,Jharkhand,Brahmani And Baitarni
+Karnataka_Bagalkote,0,Karnataka,Krishna
+Karnataka_Ballari,0,Karnataka,Krishna
+Karnataka_Belagavi,0,Karnataka,Krishna
+Karnataka_Bengaluru Rural,0,Karnataka,Cauvery
+Karnataka_Bengaluru Urban,0,Karnataka,Cauvery
+Karnataka_Bidar,0,Karnataka,Godavari
+Karnataka_Chamarajanagara,0,Karnataka,Cauvery
+Karnataka_Chikkaballapura,0,Karnataka,East Flowing Rivers Between Pennar And Kanyakumari
+Karnataka_Chikkamagaluru,0,Karnataka,Cauvery
+Karnataka_Chitradurga,0,Karnataka,Krishna
+Karnataka_Dakshina Kannada,0,Karnataka,West Flowing Rivers From Tadri To Kanyakumari
+Karnataka_Davangere,0,Karnataka,Krishna
+Karnataka_Dharwad,0,Karnataka,Krishna
+Karnataka_Gadag,0,Karnataka,Krishna
+Karnataka_Hassan,0,Karnataka,Cauvery
+Karnataka_Haveri,0,Karnataka,Krishna
+Karnataka_Kalaburagi,0,Karnataka,Krishna
+Karnataka_Kodagu,0,Karnataka,Cauvery
+Karnataka_Kolar,0,Karnataka,East Flowing Rivers Between Pennar And Kanyakumari
+Karnataka_Koppal,0,Karnataka,Krishna
+Karnataka_Mandya,0,Karnataka,Cauvery
+Karnataka_Mysuru,0,Karnataka,Cauvery
+Karnataka_Raichur,0,Karnataka,Krishna
+Karnataka_Ramanagara,0,Karnataka,Cauvery
+Karnataka_Shivamogga,0,Karnataka,Krishna
+Karnataka_Tumakuru,0,Karnataka,Cauvery
+Karnataka_Udupi,0,Karnataka,West Flowing Rivers From Tadri To Kanyakumari
+Karnataka_Uttara Kannada,0,Karnataka,Krishna
+Karnataka_Vijayapura,0,Karnataka,Krishna
+Karnataka_Yadgir,0,Karnataka,Krishna
+Kerala_Alappuzha,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Ernakulam,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Idukki,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Kannur,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Kasaragod,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Kollam,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Kottayam,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Kozhikode,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Malappuram,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Palakkad,0,Kerala,Cauvery
+Kerala_Pathanamthitta,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Thiruvananthapuram,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Thrissur,0,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kerala_Wayanad,0,Kerala,Cauvery
+Madhya Pradesh_Alirajpur,0,Madhya Pradesh,Narmada
+Madhya Pradesh_Anuppur,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Ashoknagar,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Balaghat,0,Madhya Pradesh,Godavari
+Madhya Pradesh_Barwani,0,Madhya Pradesh,Narmada
+Madhya Pradesh_Betul,0,Madhya Pradesh,Godavari
+Madhya Pradesh_Bhind,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Bhopal,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Burhanpur,0,Madhya Pradesh,Tapi
+Madhya Pradesh_Chhatarpur,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Chhindwara,0,Madhya Pradesh,Godavari
+Madhya Pradesh_Damoh,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Datia,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Dewas,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Dhar,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Dindori,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Guna,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Gwalior,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Harda,0,Madhya Pradesh,Narmada
+Madhya Pradesh_Indore,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Jabalpur,0,Madhya Pradesh,Narmada
+Madhya Pradesh_Jhabua,0,Madhya Pradesh,Mahi
+Madhya Pradesh_Katni,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Khandwa (East Nimar),0,Madhya Pradesh,Narmada
+Madhya Pradesh_Khargone (West Nimar),0,Madhya Pradesh,Narmada
+Madhya Pradesh_Mandla,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Mandsaur,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Morena,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Narmadapuram,0,Madhya Pradesh,Narmada
+Madhya Pradesh_Narsimhapur,0,Madhya Pradesh,Narmada
+Madhya Pradesh_Neemuch,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Panna,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Raisen,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Rajgarh,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Ratlam,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Rewa,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Sagar,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Satna,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Sehore,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Seoni,0,Madhya Pradesh,Godavari
+Madhya Pradesh_Shahdol,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Shajapur,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Sheopur,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Shivpuri,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Sidhi,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Singrauli,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Tikamgarh,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Ujjain,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Umaria,0,Madhya Pradesh,Ganga
+Madhya Pradesh_Vidisha,0,Madhya Pradesh,Ganga
+Maharashtra_Ahmednagar,0,Maharashtra,Godavari
+Maharashtra_Akola,0,Maharashtra,Tapi
+Maharashtra_Amravati,0,Maharashtra,Godavari
+Maharashtra_Beed,0,Maharashtra,Godavari
+Maharashtra_Bhandara,0,Maharashtra,Godavari
+Maharashtra_Buldhana,0,Maharashtra,Godavari
+Maharashtra_Chandrapur,0,Maharashtra,Godavari
+Maharashtra_Chhatrapati Sambhajinagar,0,Maharashtra,Godavari
+Maharashtra_Dharashiv,0,Maharashtra,Godavari
+Maharashtra_Dhule,0,Maharashtra,Tapi
+Maharashtra_Gadchiroli,0,Maharashtra,Godavari
+Maharashtra_Gondia,0,Maharashtra,Godavari
+Maharashtra_Hingoli,0,Maharashtra,Godavari
+Maharashtra_Jalgaon,0,Maharashtra,Tapi
+Maharashtra_Jalna,0,Maharashtra,Godavari
+Maharashtra_Kolhapur,0,Maharashtra,Krishna
+Maharashtra_Latur,0,Maharashtra,Godavari
+Maharashtra_Mumbai,0,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Maharashtra_Mumbai Suburban,0,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Maharashtra_Nagpur,0,Maharashtra,Godavari
+Maharashtra_Nanded,0,Maharashtra,Godavari
+Maharashtra_Nandurbar,0,Maharashtra,Narmada
+Maharashtra_Nashik,0,Maharashtra,Godavari
+Maharashtra_Parbhani,0,Maharashtra,Godavari
+Maharashtra_Pune,0,Maharashtra,Godavari
+Maharashtra_Raigad,0,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Maharashtra_Ratnagiri,0,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Maharashtra_Sangli,0,Maharashtra,Krishna
+Maharashtra_Satara,0,Maharashtra,Krishna
+Maharashtra_Sindhudurg,0,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Maharashtra_Solapur,0,Maharashtra,Krishna
+Maharashtra_Thane,0,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Maharashtra_Wardha,0,Maharashtra,Godavari
+Maharashtra_Washim,0,Maharashtra,Godavari
+Maharashtra_Yavatmal,0,Maharashtra,Godavari
+Manipur_Imphal East,0,Manipur,Minor Rivers Draining Into Myanmar And Bangladesh
+Meghalaya_East Garo Hills,0,Meghalaya,Barak And Others
+Meghalaya_East Khasi Hills,0,Meghalaya,Barak And Others
+Meghalaya_Ri Bhoi,0,Meghalaya,Brahamaputra
+Meghalaya_South Garo Hills,0,Meghalaya,Barak And Others
+Meghalaya_West Garo Hills,0,Meghalaya,Barak And Others
+Meghalaya_West Jaintia Hills,0,Meghalaya,Barak And Others
+Meghalaya_West Khasi Hills,0,Meghalaya,Brahamaputra
+Nagaland_Dimapur,0,Nagaland,Brahamaputra
+Nagaland_Kohima,0,Nagaland,Brahamaputra
+Nagaland_Mokokchung,0,Nagaland,Brahamaputra
+Nagaland_Mon,0,Nagaland,Brahamaputra
+Nagaland_Wokha,0,Nagaland,Brahamaputra
+Odisha_Anugul,0,Odisha,Brahmani And Baitarni
+Odisha_Balangir,0,Odisha,Mahanadi
+Odisha_Baleshwar,0,Odisha,Brahmani And Baitarni
+Odisha_Bargarh,0,Odisha,Mahanadi
+Odisha_Bhadrak,0,Odisha,Brahmani And Baitarni
+Odisha_Boudh,0,Odisha,Mahanadi
+Odisha_Cuttack,0,Odisha,Mahanadi
+Odisha_Deogarh,0,Odisha,Brahmani And Baitarni
+Odisha_Dhenkanal,0,Odisha,Brahmani And Baitarni
+Odisha_Gajapati,0,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Odisha_Ganjam,0,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Odisha_Jagatsinghapur,0,Odisha,Mahanadi
+Odisha_Jajapur,0,Odisha,Brahmani And Baitarni
+Odisha_Jharsuguda,0,Odisha,Mahanadi
+Odisha_Kalahandi,0,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Odisha_Kandhamal,0,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Odisha_Kendrapara,0,Odisha,Brahmani And Baitarni
+Odisha_Kendujhar,0,Odisha,Brahmani And Baitarni
+Odisha_Khordha,0,Odisha,Mahanadi
+Odisha_Koraput,0,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Odisha_Malkangiri,0,Odisha,Godavari
+Odisha_Mayurbhanj,0,Odisha,Brahmani And Baitarni
+Odisha_Nabarangpur,0,Odisha,Godavari
+Odisha_Nayagarh,0,Odisha,Mahanadi
+Odisha_Nuapada,0,Odisha,Mahanadi
+Odisha_Puri,0,Odisha,Mahanadi
+Odisha_Rayagada,0,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Odisha_Sambalpur,0,Odisha,Brahmani And Baitarni
+Odisha_Sonepur,0,Odisha,Mahanadi
+Odisha_Sundargarh,0,Odisha,Brahmani And Baitarni
+Puducherry_Karaikal,0,Puducherry,Cauvery
+Puducherry_Pondicherry,0,Puducherry,East Flowing Rivers Between Pennar And Kanyakumari
+Puducherry_Yanam,0,Puducherry,Godavari
+Punjab_Amritsar,0,Punjab,Indus (Up To Border)
+Punjab_Barnala,1,Punjab,Indus (Up To Border)
+Punjab_Bathinda,0,Punjab,Indus (Up To Border)
+Punjab_Faridkot,0,Punjab,Indus (Up To Border)
+Punjab_Fatehgarh Sahib,1,Punjab,Indus (Up To Border)
+Punjab_Ferozepur,0,Punjab,Indus (Up To Border)
+Punjab_Gurdaspur,0,Punjab,Indus (Up To Border)
+Punjab_Hoshiarpur,0,Punjab,Indus (Up To Border)
+Punjab_Jalandhar,1,Punjab,Indus (Up To Border)
+Punjab_Kapurthala,0,Punjab,Indus (Up To Border)
+Punjab_Ludhiana,0,Punjab,Indus (Up To Border)
+Punjab_Mansa,0,Punjab,Indus (Up To Border)
+Punjab_Moga,1,Punjab,Indus (Up To Border)
+Punjab_Patiala,1,Punjab,Indus (Up To Border)
+Punjab_Rupnagar,0,Punjab,Indus (Up To Border)
+Punjab_S.A.S Nagar,0,Punjab,Indus (Up To Border)
+Punjab_Sangrur,1,Punjab,Indus (Up To Border)
+Punjab_Shahid Bhagat Singh Nagar,1,Punjab,Indus (Up To Border)
+Punjab_Sri Muktsar Sahib,0,Punjab,Indus (Up To Border)
+Punjab_Tarn Taran,1,Punjab,Indus (Up To Border)
+Rajasthan_Ajmer,0,Rajasthan,Ganga
+Rajasthan_Alwar,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Banswara,0,Rajasthan,Mahi
+Rajasthan_Baran,0,Rajasthan,Ganga
+Rajasthan_Barmer,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Bharatpur,0,Rajasthan,Ganga
+Rajasthan_Bhilwara,0,Rajasthan,Ganga
+Rajasthan_Bikaner,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Bundi,0,Rajasthan,Ganga
+Rajasthan_Chittorgarh,0,Rajasthan,Ganga
+Rajasthan_Churu,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Dausa,1,Rajasthan,Ganga
+Rajasthan_Dholpur,0,Rajasthan,Ganga
+Rajasthan_Dungarpur,0,Rajasthan,Mahi
+Rajasthan_Ganganagar,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Hanumangarh,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Jaipur,1,Rajasthan,Ganga
+Rajasthan_Jaisalmer,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Jalore,1,Rajasthan,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Rajasthan_Jhalawar,0,Rajasthan,Ganga
+Rajasthan_Jhunjhunu,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Jodhpur,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Karauli,0,Rajasthan,Ganga
+Rajasthan_Kota,0,Rajasthan,Ganga
+Rajasthan_Nagaur,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Pali,0,Rajasthan,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Rajasthan_Pratapgarh,0,Rajasthan,Mahi
+Rajasthan_Rajsamand,0,Rajasthan,Ganga
+Rajasthan_Sawai Madhopur,0,Rajasthan,Ganga
+Rajasthan_Sikar,1,Rajasthan,Area Of Inland Drainage In Rajasthan
+Rajasthan_Sirohi,0,Rajasthan,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Rajasthan_Tonk,0,Rajasthan,Ganga
+Rajasthan_Udaipur,0,Rajasthan,Ganga
+Tamil Nadu_Ariyalur,0,Tamil Nadu,Cauvery
+Tamil Nadu_Chennai,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Coimbatore,0,Tamil Nadu,Cauvery
+Tamil Nadu_Cuddalore,0,Tamil Nadu,Cauvery
+Tamil Nadu_Dharmapuri,0,Tamil Nadu,Cauvery
+Tamil Nadu_Dindigul,0,Tamil Nadu,Cauvery
+Tamil Nadu_Erode,0,Tamil Nadu,Cauvery
+Tamil Nadu_Kancheepuram,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Kanniyakumari,0,Tamil Nadu,West Flowing Rivers From Tadri To Kanyakumari
+Tamil Nadu_Karur,0,Tamil Nadu,Cauvery
+Tamil Nadu_Krishnagiri,0,Tamil Nadu,Cauvery
+Tamil Nadu_Madurai,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Nagapattinam,0,Tamil Nadu,Cauvery
+Tamil Nadu_Namakkal,0,Tamil Nadu,Cauvery
+Tamil Nadu_Perambalur,0,Tamil Nadu,Cauvery
+Tamil Nadu_Pudukkottai,0,Tamil Nadu,Cauvery
+Tamil Nadu_Ramanathapuram,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Salem,0,Tamil Nadu,Cauvery
+Tamil Nadu_Sivaganga,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Thanjavur,0,Tamil Nadu,Cauvery
+Tamil Nadu_The Nilgiris,0,Tamil Nadu,Cauvery
+Tamil Nadu_Theni,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Thiruvallur,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Thiruvarur,0,Tamil Nadu,Cauvery
+Tamil Nadu_Thoothukkudi,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Tiruchirappalli,0,Tamil Nadu,Cauvery
+Tamil Nadu_Tirunelveli,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Tiruppur,0,Tamil Nadu,Cauvery
+Tamil Nadu_Tiruvannamalai,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Vellore,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Viluppuram,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tamil Nadu_Virudhunagar,0,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Telangana_Adilabad,0,Telangana,Godavari
+Telangana_Hyderabad,0,Telangana,Krishna
+Telangana_Karimnagar,0,Telangana,Godavari
+Telangana_Khammam,0,Telangana,East Flowing Rivers Between Mahanadi And Pennar
+Telangana_Mahabubnagar,0,Telangana,Krishna
+Telangana_Medak,1,Telangana,Godavari
+Telangana_Nalgonda,0,Telangana,Krishna
+Telangana_Nizamabad,0,Telangana,Godavari
+Telangana_Ranga Reddy,0,Telangana,Godavari
+Telangana_Warangal,0,Telangana,Godavari
+The Dadra And Nagar Haveli And Daman And Diu_Dadra And Nagar Haveli,0,The Dadra And Nagar Haveli And Daman And Diu,West Flowing Rivers From Tapi To Tadri
+The Dadra And Nagar Haveli And Daman And Diu_Daman,0,The Dadra And Nagar Haveli And Daman And Diu,West Flowing Rivers From Tapi To Tadri
+The Dadra And Nagar Haveli And Daman And Diu_Diu,0,The Dadra And Nagar Haveli And Daman And Diu,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Tripura_Dhalai,0,Tripura,Barak And Others
+Tripura_North Tripura,0,Tripura,Barak And Others
+Tripura_South Tripura,0,Tripura,Barak And Others
+Tripura_West Tripura,0,Tripura,Barak And Others
+Uttar Pradesh_Agra,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Aligarh,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Ambedkar Nagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Amroha,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Auraiya,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Ayodhya,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Azamgarh,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Baghpat,1,Uttar Pradesh,Ganga
+Uttar Pradesh_Bahraich,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Ballia,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Balrampur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Banda,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Barabanki,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Bareilly,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Basti,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Bhadohi,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Bijnor,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Budaun,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Bulandshahr,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Chandauli,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Chitrakoot,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Deoria,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Etah,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Etawah,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Farrukhabad,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Fatehpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Firozabad,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Gautam Buddha Nagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Ghaziabad,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Ghazipur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Gonda,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Gorakhpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Hamirpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Hardoi,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Hathras,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Jalaun,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Jaunpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Jhansi,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kannauj,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kanpur Dehat,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kanpur Nagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kasganj,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kaushambi,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kheri,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Kushi Nagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Lalitpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Lucknow,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Maharajganj,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Mahoba,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Mainpuri,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Mathura,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Mau,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Meerut,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Mirzapur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Moradabad,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Muzaffarnagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Pilibhit,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Pratapgarh,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Prayagraj,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Rae Bareli,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Rampur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Saharanpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Sant Kabeer Nagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Shahjahanpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Shravasti,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Siddharth Nagar,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Sitapur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Sonbhadra,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Sultanpur,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Unnao,0,Uttar Pradesh,Ganga
+Uttar Pradesh_Varanasi,0,Uttar Pradesh,Ganga
+Uttarakhand_Champawat,1,Uttarakhand,Ganga
+Uttarakhand_Dehradun,0,Uttarakhand,Ganga
+Uttarakhand_Haridwar,0,Uttarakhand,Ganga
+Uttarakhand_Nainital,1,Uttarakhand,Ganga
+Uttarakhand_Udam Singh Nagar,0,Uttarakhand,Ganga
+West Bengal_Bankura,0,West Bengal,Ganga
+West Bengal_Birbhum,0,West Bengal,Ganga
+West Bengal_Cooch Behar,0,West Bengal,Brahamaputra
+West Bengal_Dakshin Dinajpur,0,West Bengal,Ganga
+West Bengal_Darjeeling,0,West Bengal,Brahamaputra
+West Bengal_Hooghly,0,West Bengal,Ganga
+West Bengal_Howrah,0,West Bengal,Ganga
+West Bengal_Jalpaiguri,0,West Bengal,Brahamaputra
+West Bengal_Malda,0,West Bengal,Ganga
+West Bengal_Murshidabad,0,West Bengal,Ganga
+West Bengal_Nadia,0,West Bengal,Ganga
+West Bengal_North 24 Parganas,0,West Bengal,Ganga
+West Bengal_Paschim Bardhaman,0,West Bengal,Ganga
+West Bengal_Paschim Medinipur,0,West Bengal,Ganga
+West Bengal_Purba Medinipur,0,West Bengal,Ganga
+West Bengal_Purulia,0,West Bengal,Ganga
+West Bengal_South 24 Parganas,0,West Bengal,Ganga
+West Bengal_Uttar Dinajpur,0,West Bengal,Ganga

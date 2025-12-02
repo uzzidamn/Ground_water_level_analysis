@@ -1,0 +1,566 @@
+district,cluster,state_first,basin_first
+Adilabad,1,Telangana,Godavari
+Agra,1,Uttar Pradesh,Ganga
+Ahmedabad,0,Gujarat,Sabarmati
+Ahmednagar,1,Maharashtra,Godavari
+Ajmer,1,Rajasthan,Ganga
+Akola,1,Maharashtra,Tapi
+Alappuzha,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Aligarh,1,Uttar Pradesh,Ganga
+Alirajpur,1,Madhya Pradesh,Narmada
+Alwar,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Ambala,1,Haryana,Indus (Up To Border)
+Ambedkar Nagar,1,Uttar Pradesh,Ganga
+Amravati,1,Maharashtra,Godavari
+Amreli,1,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Amritsar,1,Punjab,Indus (Up To Border)
+Amroha,1,Uttar Pradesh,Ganga
+Anand,1,Gujarat,Mahi
+Ananthapuramu,1,Andhra Pradesh,Krishna
+Anantnag,1,Jammu And Kashmir,Indus (Up To Border)
+Anugul,1,Odisha,Brahmani And Baitarni
+Anuppur,1,Madhya Pradesh,Ganga
+Araria,1,Bihar,Ganga
+Ariyalur,1,Tamil Nadu,Cauvery
+Arwal,1,Bihar,Ganga
+Ashoknagar,1,Madhya Pradesh,Ganga
+Auraiya,1,Uttar Pradesh,Ganga
+Aurangabad,1,Bihar,Ganga
+Ayodhya,1,Uttar Pradesh,Ganga
+Azamgarh,1,Uttar Pradesh,Ganga
+Bagalkote,1,Karnataka,Krishna
+Baghpat,0,Uttar Pradesh,Ganga
+Bahraich,1,Uttar Pradesh,Ganga
+Baksa,1,Assam,Brahamaputra
+Balaghat,1,Madhya Pradesh,Godavari
+Balangir,1,Odisha,Mahanadi
+Baleshwar,1,Odisha,Brahmani And Baitarni
+Ballari,1,Karnataka,Krishna
+Ballia,1,Uttar Pradesh,Ganga
+Balrampur,1,Uttar Pradesh,Ganga
+Banas Kantha,0,Gujarat,Sabarmati
+Banda,1,Uttar Pradesh,Ganga
+Banka,1,Bihar,Ganga
+Bankura,1,West Bengal,Ganga
+Banswara,1,Rajasthan,Mahi
+Barabanki,1,Uttar Pradesh,Ganga
+Baran,1,Rajasthan,Ganga
+Bareilly,1,Uttar Pradesh,Ganga
+Bargarh,1,Odisha,Mahanadi
+Barmer,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Barnala,0,Punjab,Indus (Up To Border)
+Barpeta,1,Assam,Brahamaputra
+Barwani,1,Madhya Pradesh,Narmada
+Bastar,1,Chhattisgarh,Godavari
+Basti,1,Uttar Pradesh,Ganga
+Bathinda,0,Punjab,Indus (Up To Border)
+Beed,1,Maharashtra,Godavari
+Begusarai,1,Bihar,Ganga
+Belagavi,1,Karnataka,Krishna
+Bengaluru Rural,1,Karnataka,Cauvery
+Bengaluru Urban,1,Karnataka,Cauvery
+Betul,1,Madhya Pradesh,Godavari
+Bhadohi,1,Uttar Pradesh,Ganga
+Bhadrak,1,Odisha,Brahmani And Baitarni
+Bhagalpur,1,Bihar,Ganga
+Bhandara,1,Maharashtra,Godavari
+Bharatpur,1,Rajasthan,Ganga
+Bharuch,1,Gujarat,Mahi
+Bhavnagar,0,Gujarat,Sabarmati
+Bhilwara,1,Rajasthan,Ganga
+Bhind,1,Madhya Pradesh,Ganga
+Bhiwani,1,Haryana,Area Of Inland Drainage In Rajasthan
+Bhojpur,1,Bihar,Ganga
+Bhopal,1,Madhya Pradesh,Ganga
+Bidar,1,Karnataka,Godavari
+Bijnor,1,Uttar Pradesh,Ganga
+Bikaner,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Bilaspur,1,Chhattisgarh,Ganga
+Birbhum,1,West Bengal,Ganga
+Bokaro,1,Jharkhand,Ganga
+Bongaigaon,1,Assam,Brahamaputra
+Boudh,1,Odisha,Mahanadi
+Budaun,1,Uttar Pradesh,Ganga
+Bulandshahr,1,Uttar Pradesh,Ganga
+Buldhana,1,Maharashtra,Godavari
+Bundi,1,Rajasthan,Ganga
+Burhanpur,1,Madhya Pradesh,Tapi
+Buxar,1,Bihar,Ganga
+Cachar,1,Assam,Barak And Others
+Central,0,Delhi,Ganga
+Chamarajanagara,1,Karnataka,Cauvery
+Champawat,0,Uttarakhand,Ganga
+Chandauli,1,Uttar Pradesh,Ganga
+Chandigarh,0,Chandigarh,Indus (Up To Border)
+Chandrapur,1,Maharashtra,Godavari
+Changlang,1,Arunachal Pradesh,Brahamaputra
+Chatra,1,Jharkhand,Ganga
+Chennai,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Chhatarpur,1,Madhya Pradesh,Ganga
+Chhatrapati Sambhajinagar,1,Maharashtra,Godavari
+Chhindwara,1,Madhya Pradesh,Godavari
+Chikkaballapura,1,Karnataka,East Flowing Rivers Between Pennar And Kanyakumari
+Chikkamagaluru,1,Karnataka,Cauvery
+Chirang,1,Assam,Brahamaputra
+Chitradurga,1,Karnataka,Krishna
+Chitrakoot,1,Uttar Pradesh,Ganga
+Chittoor,1,Andhra Pradesh,East Flowing Rivers Between Pennar And Kanyakumari
+Chittorgarh,1,Rajasthan,Ganga
+Churu,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Coimbatore,1,Tamil Nadu,Cauvery
+Cooch Behar,1,West Bengal,Brahamaputra
+Cuddalore,1,Tamil Nadu,Cauvery
+Cuttack,1,Odisha,Mahanadi
+Dadra And Nagar Haveli,1,The Dadra And Nagar Haveli And Daman And Diu,West Flowing Rivers From Tapi To Tadri
+Dahod,1,Gujarat,Mahi
+Dakshin Bastar Dantewada,1,Chhattisgarh,Godavari
+Dakshin Dinajpur,1,West Bengal,Ganga
+Dakshina Kannada,1,Karnataka,West Flowing Rivers From Tadri To Kanyakumari
+Daman,1,The Dadra And Nagar Haveli And Daman And Diu,West Flowing Rivers From Tapi To Tadri
+Damoh,1,Madhya Pradesh,Ganga
+Dangs,1,Gujarat,West Flowing Rivers From Tapi To Tadri
+Darbhanga,1,Bihar,Ganga
+Darjeeling,1,West Bengal,Brahamaputra
+Darrang,1,Assam,Brahamaputra
+Datia,1,Madhya Pradesh,Ganga
+Dausa,0,Rajasthan,Ganga
+Davangere,1,Karnataka,Krishna
+Dehradun,1,Uttarakhand,Ganga
+Deogarh,1,Odisha,Brahmani And Baitarni
+Deoghar,1,Jharkhand,Ganga
+Deoria,1,Uttar Pradesh,Ganga
+Dewas,1,Madhya Pradesh,Ganga
+Dhalai,1,Tripura,Barak And Others
+Dhamtari,1,Chhattisgarh,Mahanadi
+Dhanbad,1,Jharkhand,Ganga
+Dhar,1,Madhya Pradesh,Ganga
+Dharashiv,1,Maharashtra,Godavari
+Dharmapuri,1,Tamil Nadu,Cauvery
+Dharwad,1,Karnataka,Krishna
+Dhemaji,1,Assam,Brahamaputra
+Dhenkanal,1,Odisha,Brahmani And Baitarni
+Dholpur,1,Rajasthan,Ganga
+Dhubri,1,Assam,Brahamaputra
+Dhule,1,Maharashtra,Tapi
+Dibrugarh,1,Assam,Brahamaputra
+Dimapur,1,Nagaland,Brahamaputra
+Dindigul,1,Tamil Nadu,Cauvery
+Dindori,1,Madhya Pradesh,Ganga
+Diu,1,The Dadra And Nagar Haveli And Daman And Diu,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Dumka,1,Jharkhand,Ganga
+Dungarpur,1,Rajasthan,Mahi
+Durg,1,Chhattisgarh,Mahanadi
+East,1,Delhi,Ganga
+East Garo Hills,1,Meghalaya,Barak And Others
+East Godavari,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+East Khasi Hills,1,Meghalaya,Barak And Others
+East Siang,1,Arunachal Pradesh,Brahamaputra
+East Singhbum,1,Jharkhand,Subernarekha
+Ernakulam,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Erode,1,Tamil Nadu,Cauvery
+Etah,1,Uttar Pradesh,Ganga
+Etawah,1,Uttar Pradesh,Ganga
+Faridabad,0,Haryana,Ganga
+Faridkot,1,Punjab,Indus (Up To Border)
+Farrukhabad,1,Uttar Pradesh,Ganga
+Fatehabad,0,Haryana,Indus (Up To Border)
+Fatehgarh Sahib,0,Punjab,Indus (Up To Border)
+Fatehpur,1,Uttar Pradesh,Ganga
+Ferozepur,1,Punjab,Indus (Up To Border)
+Firozabad,1,Uttar Pradesh,Ganga
+Gadag,1,Karnataka,Krishna
+Gadchiroli,1,Maharashtra,Godavari
+Gajapati,1,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Gandhinagar,0,Gujarat,Sabarmati
+Ganganagar,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Ganjam,1,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Garhwa,1,Jharkhand,Ganga
+Gautam Buddha Nagar,0,Uttar Pradesh,Ganga
+Gaya,1,Bihar,Ganga
+Ghaziabad,1,Uttar Pradesh,Ganga
+Ghazipur,1,Uttar Pradesh,Ganga
+Giridih,1,Jharkhand,Ganga
+Goalpara,1,Assam,Brahamaputra
+Godda,1,Jharkhand,Ganga
+Golaghat,1,Assam,Brahamaputra
+Gonda,1,Uttar Pradesh,Ganga
+Gondia,1,Maharashtra,Godavari
+Gopalganj,1,Bihar,Ganga
+Gorakhpur,1,Uttar Pradesh,Ganga
+Gumla,1,Jharkhand,Brahmani And Baitarni
+Guna,1,Madhya Pradesh,Ganga
+Guntur,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Gurdaspur,1,Punjab,Indus (Up To Border)
+Gurugram,0,Haryana,Ganga
+Gwalior,1,Madhya Pradesh,Ganga
+Hailakandi,1,Assam,Barak And Others
+Hamirpur,1,Himachal Pradesh,Indus (Up To Border)
+Hanumangarh,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Harda,1,Madhya Pradesh,Narmada
+Hardoi,1,Uttar Pradesh,Ganga
+Haridwar,1,Uttarakhand,Ganga
+Hassan,1,Karnataka,Cauvery
+Hathras,1,Uttar Pradesh,Ganga
+Haveri,1,Karnataka,Krishna
+Hazaribagh,1,Jharkhand,Ganga
+Hingoli,1,Maharashtra,Godavari
+Hisar,1,Haryana,Area Of Inland Drainage In Rajasthan
+Hooghly,1,West Bengal,Ganga
+Hoshiarpur,1,Punjab,Indus (Up To Border)
+Howrah,1,West Bengal,Ganga
+Hyderabad,1,Telangana,Krishna
+Idukki,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Imphal East,1,Manipur,Minor Rivers Draining Into Myanmar And Bangladesh
+Indore,1,Madhya Pradesh,Ganga
+Jabalpur,1,Madhya Pradesh,Narmada
+Jagatsinghapur,1,Odisha,Mahanadi
+Jaipur,0,Rajasthan,Ganga
+Jaisalmer,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Jajapur,1,Odisha,Brahmani And Baitarni
+Jalandhar,0,Punjab,Indus (Up To Border)
+Jalaun,1,Uttar Pradesh,Ganga
+Jalgaon,1,Maharashtra,Tapi
+Jalna,1,Maharashtra,Godavari
+Jalore,0,Rajasthan,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Jalpaiguri,1,West Bengal,Brahamaputra
+Jammu,1,Jammu And Kashmir,Indus (Up To Border)
+Jamnagar,1,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Jamtara,1,Jharkhand,Ganga
+Jamui,1,Bihar,Ganga
+Janjgir-Champa,1,Chhattisgarh,Mahanadi
+Jashpur,1,Chhattisgarh,Brahmani And Baitarni
+Jaunpur,1,Uttar Pradesh,Ganga
+Jehanabad,1,Bihar,Ganga
+Jhabua,1,Madhya Pradesh,Mahi
+Jhajjar,1,Haryana,Area Of Inland Drainage In Rajasthan
+Jhalawar,1,Rajasthan,Ganga
+Jhansi,1,Uttar Pradesh,Ganga
+Jharsuguda,1,Odisha,Mahanadi
+Jhunjhunu,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Jind,0,Haryana,Area Of Inland Drainage In Rajasthan
+Jodhpur,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Jorhat,1,Assam,Brahamaputra
+Junagadh,1,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Kabeerdham,1,Chhattisgarh,Mahanadi
+Kachchh,1,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Kaimur (Bhabua),1,Bihar,Ganga
+Kaithal,0,Haryana,Area Of Inland Drainage In Rajasthan
+Kalaburagi,1,Karnataka,Krishna
+Kalahandi,1,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Kamrup,1,Assam,Brahamaputra
+Kamrup Metro,1,Assam,Brahamaputra
+Kancheepuram,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Kandhamal,1,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Kangra,1,Himachal Pradesh,Indus (Up To Border)
+Kannauj,1,Uttar Pradesh,Ganga
+Kanniyakumari,1,Tamil Nadu,West Flowing Rivers From Tadri To Kanyakumari
+Kannur,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kanpur Dehat,1,Uttar Pradesh,Ganga
+Kanpur Nagar,1,Uttar Pradesh,Ganga
+Kapurthala,0,Punjab,Indus (Up To Border)
+Karaikal,1,Puducherry,Cauvery
+Karauli,1,Rajasthan,Ganga
+Karbi Anglong,1,Assam,Brahamaputra
+Karimganj,1,Assam,Barak And Others
+Karimnagar,1,Telangana,Godavari
+Karnal,0,Haryana,Area Of Inland Drainage In Rajasthan
+Karur,1,Tamil Nadu,Cauvery
+Kasaragod,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kasganj,1,Uttar Pradesh,Ganga
+Kathua,1,Jammu And Kashmir,Indus (Up To Border)
+Katihar,1,Bihar,Ganga
+Katni,1,Madhya Pradesh,Ganga
+Kaushambi,1,Uttar Pradesh,Ganga
+Kendrapara,1,Odisha,Brahmani And Baitarni
+Kendujhar,1,Odisha,Brahmani And Baitarni
+Khagaria,1,Bihar,Ganga
+Khammam,1,Telangana,East Flowing Rivers Between Mahanadi And Pennar
+Khandwa (East Nimar),1,Madhya Pradesh,Narmada
+Khargone (West Nimar),1,Madhya Pradesh,Narmada
+Kheda,1,Gujarat,Mahi
+Kheri,1,Uttar Pradesh,Ganga
+Khordha,1,Odisha,Mahanadi
+Khunti,1,Jharkhand,Brahmani And Baitarni
+Kishanganj,1,Bihar,Ganga
+Kodagu,1,Karnataka,Cauvery
+Koderma,1,Jharkhand,Ganga
+Kohima,1,Nagaland,Brahamaputra
+Kokrajhar,1,Assam,Brahamaputra
+Kolar,1,Karnataka,East Flowing Rivers Between Pennar And Kanyakumari
+Kolhapur,1,Maharashtra,Krishna
+Kollam,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Koppal,1,Karnataka,Krishna
+Koraput,1,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Korba,1,Chhattisgarh,Mahanadi
+Korea,1,Chhattisgarh,Ganga
+Kota,1,Rajasthan,Ganga
+Kottayam,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Kozhikode,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Krishna,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Krishnagiri,1,Tamil Nadu,Cauvery
+Kullu,1,Himachal Pradesh,Indus (Up To Border)
+Kurnool,1,Andhra Pradesh,Krishna
+Kurukshetra,0,Haryana,Area Of Inland Drainage In Rajasthan
+Kushi Nagar,1,Uttar Pradesh,Ganga
+Lakhimpur,1,Assam,Brahamaputra
+Lakhisarai,1,Bihar,Ganga
+Lalitpur,1,Uttar Pradesh,Ganga
+Latehar,1,Jharkhand,Ganga
+Latur,1,Maharashtra,Godavari
+Lohardaga,1,Jharkhand,Brahmani And Baitarni
+Lohit,1,Arunachal Pradesh,Brahamaputra
+Lucknow,1,Uttar Pradesh,Ganga
+Ludhiana,1,Punjab,Indus (Up To Border)
+Madhepura,1,Bihar,Ganga
+Madhubani,1,Bihar,Ganga
+Madurai,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Mahabubnagar,1,Telangana,Krishna
+Maharajganj,1,Uttar Pradesh,Ganga
+Mahasamund,1,Chhattisgarh,Mahanadi
+Mahendragarh,0,Haryana,Area Of Inland Drainage In Rajasthan
+Mahesana,0,Gujarat,Sabarmati
+Mahoba,1,Uttar Pradesh,Ganga
+Mainpuri,1,Uttar Pradesh,Ganga
+Malappuram,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Malda,1,West Bengal,Ganga
+Malkangiri,1,Odisha,Godavari
+Mandi,1,Himachal Pradesh,Indus (Up To Border)
+Mandla,1,Madhya Pradesh,Ganga
+Mandsaur,1,Madhya Pradesh,Ganga
+Mandya,1,Karnataka,Cauvery
+Mansa,1,Punjab,Indus (Up To Border)
+Marigaon,1,Assam,Brahamaputra
+Mathura,1,Uttar Pradesh,Ganga
+Mau,1,Uttar Pradesh,Ganga
+Mayurbhanj,1,Odisha,Brahmani And Baitarni
+Medak,0,Telangana,Godavari
+Meerut,1,Uttar Pradesh,Ganga
+Mirzapur,1,Uttar Pradesh,Ganga
+Moga,0,Punjab,Indus (Up To Border)
+Mokokchung,1,Nagaland,Brahamaputra
+Mon,1,Nagaland,Brahamaputra
+Moradabad,1,Uttar Pradesh,Ganga
+Morena,1,Madhya Pradesh,Ganga
+Mumbai,1,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Mumbai Suburban,1,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Munger,1,Bihar,Ganga
+Murshidabad,1,West Bengal,Ganga
+Muzaffarnagar,1,Uttar Pradesh,Ganga
+Muzaffarpur,1,Bihar,Ganga
+Mysuru,1,Karnataka,Cauvery
+Nabarangpur,1,Odisha,Godavari
+Nadia,1,West Bengal,Ganga
+Nagaon,1,Assam,Brahamaputra
+Nagapattinam,1,Tamil Nadu,Cauvery
+Nagaur,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Nagpur,1,Maharashtra,Godavari
+Nainital,0,Uttarakhand,Ganga
+Nalanda,1,Bihar,Ganga
+Nalbari,1,Assam,Brahamaputra
+Nalgonda,1,Telangana,Krishna
+Namakkal,1,Tamil Nadu,Cauvery
+Nanded,1,Maharashtra,Godavari
+Nandurbar,1,Maharashtra,Narmada
+Narmada,1,Gujarat,Narmada
+Narmadapuram,1,Madhya Pradesh,Narmada
+Narsimhapur,1,Madhya Pradesh,Narmada
+Nashik,1,Maharashtra,Godavari
+Navsari,1,Gujarat,West Flowing Rivers From Tapi To Tadri
+Nawada,1,Bihar,Ganga
+Nayagarh,1,Odisha,Mahanadi
+Neemuch,1,Madhya Pradesh,Ganga
+New Delhi,1,Delhi,Ganga
+Nizamabad,1,Telangana,Godavari
+North,1,Delhi,Ganga
+North 24 Parganas,1,West Bengal,Ganga
+North And Middle Andaman,1,Andaman And Nicobar Islands,Drainage Area Of Andaman And Nicobar Islands Basin
+North East,0,Delhi,Ganga
+North Goa,1,Goa,West Flowing Rivers From Tapi To Tadri
+North Tripura,1,Tripura,Barak And Others
+North West,1,Delhi,Ganga
+Nuapada,1,Odisha,Mahanadi
+Nuh,1,Haryana,Ganga
+Pakur,1,Jharkhand,Ganga
+Palakkad,1,Kerala,Cauvery
+Palamu,1,Jharkhand,Ganga
+Pali,1,Rajasthan,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Palwal,1,Haryana,Ganga
+Panch Mahals,1,Gujarat,Mahi
+Panchkula,1,Haryana,Indus (Up To Border)
+Panipat,0,Haryana,Area Of Inland Drainage In Rajasthan
+Panna,1,Madhya Pradesh,Ganga
+Parbhani,1,Maharashtra,Godavari
+Paschim Bardhaman,1,West Bengal,Ganga
+Paschim Medinipur,1,West Bengal,Ganga
+Pashchim Champaran,1,Bihar,Ganga
+Patan,0,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Pathanamthitta,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Patiala,0,Punjab,Indus (Up To Border)
+Patna,1,Bihar,Ganga
+Perambalur,1,Tamil Nadu,Cauvery
+Pilibhit,1,Uttar Pradesh,Ganga
+Pondicherry,1,Puducherry,East Flowing Rivers Between Pennar And Kanyakumari
+Porbandar,1,Gujarat,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Prakasam,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Pratapgarh,1,Rajasthan,Mahi
+Prayagraj,1,Uttar Pradesh,Ganga
+Pudukkottai,1,Tamil Nadu,Cauvery
+Pune,1,Maharashtra,Godavari
+Purba Bardhaman,1,West Bengal,Ganga
+Purba Medinipur,1,West Bengal,Ganga
+Purbi Champaran,1,Bihar,Ganga
+Puri,1,Odisha,Mahanadi
+Purnia,1,Bihar,Ganga
+Purulia,1,West Bengal,Ganga
+Rae Bareli,1,Uttar Pradesh,Ganga
+Raichur,1,Karnataka,Krishna
+Raigad,1,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Raigarh,1,Chhattisgarh,Mahanadi
+Raipur,1,Chhattisgarh,Mahanadi
+Raisen,1,Madhya Pradesh,Ganga
+Rajgarh,1,Madhya Pradesh,Ganga
+Rajkot,1,Gujarat,Sabarmati
+Rajnandgaon,1,Chhattisgarh,Mahanadi
+Rajouri,1,Jammu And Kashmir,Indus (Up To Border)
+Rajsamand,1,Rajasthan,Ganga
+Ramanagara,1,Karnataka,Cauvery
+Ramanathapuram,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Ramgarh,1,Jharkhand,Ganga
+Rampur,1,Uttar Pradesh,Ganga
+Ranchi,1,Jharkhand,Brahmani And Baitarni
+Ranga Reddy,1,Telangana,Godavari
+Ratlam,1,Madhya Pradesh,Ganga
+Ratnagiri,1,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Rayagada,1,Odisha,East Flowing Rivers Between Mahanadi And Pennar
+Reasi,1,Jammu And Kashmir,Indus (Up To Border)
+Rewa,1,Madhya Pradesh,Ganga
+Rewari,0,Haryana,Area Of Inland Drainage In Rajasthan
+Ri Bhoi,1,Meghalaya,Brahamaputra
+Rohtak,1,Haryana,Area Of Inland Drainage In Rajasthan
+Rohtas,1,Bihar,Ganga
+Rupnagar,1,Punjab,Indus (Up To Border)
+S.A.S Nagar,1,Punjab,Indus (Up To Border)
+Sabar Kantha,1,Gujarat,Sabarmati
+Sagar,1,Madhya Pradesh,Ganga
+Saharanpur,1,Uttar Pradesh,Ganga
+Saharsa,1,Bihar,Ganga
+Sahebganj,1,Jharkhand,Ganga
+Salem,1,Tamil Nadu,Cauvery
+Samastipur,1,Bihar,Ganga
+Sambalpur,1,Odisha,Brahmani And Baitarni
+Sangli,1,Maharashtra,Krishna
+Sangrur,0,Punjab,Indus (Up To Border)
+Sant Kabeer Nagar,1,Uttar Pradesh,Ganga
+Saraikela Kharsawan,1,Jharkhand,Subernarekha
+Saran,1,Bihar,Ganga
+Satara,1,Maharashtra,Krishna
+Satna,1,Madhya Pradesh,Ganga
+Sawai Madhopur,1,Rajasthan,Ganga
+Sehore,1,Madhya Pradesh,Ganga
+Seoni,1,Madhya Pradesh,Godavari
+Shahdol,1,Madhya Pradesh,Ganga
+Shahid Bhagat Singh Nagar,0,Punjab,Indus (Up To Border)
+Shahjahanpur,1,Uttar Pradesh,Ganga
+Shajapur,1,Madhya Pradesh,Ganga
+Sheikhpura,1,Bihar,Ganga
+Sheohar,1,Bihar,Ganga
+Sheopur,1,Madhya Pradesh,Ganga
+Shivamogga,1,Karnataka,Krishna
+Shivpuri,1,Madhya Pradesh,Ganga
+Shravasti,1,Uttar Pradesh,Ganga
+Siddharth Nagar,1,Uttar Pradesh,Ganga
+Sidhi,1,Madhya Pradesh,Ganga
+Sikar,0,Rajasthan,Area Of Inland Drainage In Rajasthan
+Simdega,1,Jharkhand,Brahmani And Baitarni
+Sindhudurg,1,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Singrauli,1,Madhya Pradesh,Ganga
+Sirmaur,1,Himachal Pradesh,Ganga
+Sirohi,1,Rajasthan,West Flowing Rivers Of Kutch And Saurashtra Including Luni
+Sirsa,1,Haryana,Indus (Up To Border)
+Sitamarhi,1,Bihar,Ganga
+Sitapur,1,Uttar Pradesh,Ganga
+Sivaganga,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Sivasagar,1,Assam,Brahamaputra
+Siwan,1,Bihar,Ganga
+Solan,1,Himachal Pradesh,Indus (Up To Border)
+Solapur,1,Maharashtra,Krishna
+Sonbhadra,1,Uttar Pradesh,Ganga
+Sonepur,1,Odisha,Mahanadi
+Sonipat,1,Haryana,Ganga
+Sonitpur,1,Assam,Brahamaputra
+South,0,Delhi,Ganga
+South 24 Parganas,1,West Bengal,Ganga
+South Andamans,1,Andaman And Nicobar Islands,Drainage Area Of Andaman And Nicobar Islands Basin
+South Garo Hills,1,Meghalaya,Barak And Others
+South Goa,1,Goa,West Flowing Rivers From Tapi To Tadri
+South Tripura,1,Tripura,Barak And Others
+South West,1,Delhi,Ganga
+Sri Muktsar Sahib,1,Punjab,Indus (Up To Border)
+Sri Potti Sriramulu Nellore,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Srikakulam,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Sultanpur,1,Uttar Pradesh,Ganga
+Sundargarh,1,Odisha,Brahmani And Baitarni
+Supaul,1,Bihar,Ganga
+Surat,1,Gujarat,Narmada
+Surendranagar,1,Gujarat,Sabarmati
+Surguja,1,Chhattisgarh,Ganga
+Tapi,1,Gujarat,Tapi
+Tarn Taran,0,Punjab,Indus (Up To Border)
+Thane,1,Maharashtra,West Flowing Rivers From Tapi To Tadri
+Thanjavur,1,Tamil Nadu,Cauvery
+The Nilgiris,1,Tamil Nadu,Cauvery
+Theni,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Thiruvallur,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Thiruvananthapuram,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Thiruvarur,1,Tamil Nadu,Cauvery
+Thoothukkudi,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Thrissur,1,Kerala,West Flowing Rivers From Tadri To Kanyakumari
+Tikamgarh,1,Madhya Pradesh,Ganga
+Tinsukia,1,Assam,Brahamaputra
+Tirap,1,Arunachal Pradesh,Brahamaputra
+Tiruchirappalli,1,Tamil Nadu,Cauvery
+Tirunelveli,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tiruppur,1,Tamil Nadu,Cauvery
+Tiruvannamalai,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Tonk,1,Rajasthan,Ganga
+Tumakuru,1,Karnataka,Cauvery
+Udaipur,1,Rajasthan,Ganga
+Udalguri,1,Assam,Brahamaputra
+Udam Singh Nagar,1,Uttarakhand,Ganga
+Udhampur,1,Jammu And Kashmir,Indus (Up To Border)
+Udupi,1,Karnataka,West Flowing Rivers From Tadri To Kanyakumari
+Ujjain,1,Madhya Pradesh,Ganga
+Umaria,1,Madhya Pradesh,Ganga
+Una,1,Himachal Pradesh,Indus (Up To Border)
+Unnao,1,Uttar Pradesh,Ganga
+Uttar Bastar Kanker,1,Chhattisgarh,Godavari
+Uttar Dinajpur,1,West Bengal,Ganga
+Uttara Kannada,1,Karnataka,Krishna
+Vadodara,1,Gujarat,Mahi
+Vaishali,1,Bihar,Ganga
+Valsad,1,Gujarat,West Flowing Rivers From Tapi To Tadri
+Varanasi,1,Uttar Pradesh,Ganga
+Vellore,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Vidisha,1,Madhya Pradesh,Ganga
+Vijayapura,1,Karnataka,Krishna
+Viluppuram,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Virudhunagar,1,Tamil Nadu,East Flowing Rivers Between Pennar And Kanyakumari
+Visakhapatnam,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Vizianagaram,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+Warangal,1,Telangana,Godavari
+Wardha,1,Maharashtra,Godavari
+Washim,1,Maharashtra,Godavari
+Wayanad,1,Kerala,Cauvery
+West,1,Delhi,Ganga
+West Garo Hills,1,Meghalaya,Barak And Others
+West Godavari,1,Andhra Pradesh,East Flowing Rivers Between Mahanadi And Pennar
+West Jaintia Hills,1,Meghalaya,Barak And Others
+West Khasi Hills,1,Meghalaya,Brahamaputra
+West Singhbhum,1,Jharkhand,Brahmani And Baitarni
+West Tripura,1,Tripura,Barak And Others
+Wokha,1,Nagaland,Brahamaputra
+Y.S.R.,1,Andhra Pradesh,East Flowing Rivers Between Pennar And Kanyakumari
+Yadgir,1,Karnataka,Krishna
+Yamunanagar,1,Haryana,Ganga
+Yanam,1,Puducherry,Godavari
+Yavatmal,1,Maharashtra,Godavari
